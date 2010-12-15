@@ -18,3 +18,11 @@ LuaDist Features.
 - In binary mode CMake dependency is not required.
 - Can be used to deploy applications to end users.
 - Supports modified Lua interpreters such as LuaJIT transparently.
+
+Links
+-------
+[[Installation|Installation]]
+
+[[Use]]
+
+[[Tutorials|Tutorial]]
