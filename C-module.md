@@ -46,7 +46,7 @@ For example here is the CMake script for building the [LPeg](https://github.com/
 Notes
 -----
 
-If a module is build from multiple file, e.g. md5 module, the following form can be used:
+If a module is build from multiple files, e.g. md5 module, the following form can be used:
 
 	# Multiple files in subdirectory
 	ADD_LUA_MODULE(core src/md5.c src/md5lib.c src/md5.def)
