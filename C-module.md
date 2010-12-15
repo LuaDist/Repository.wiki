@@ -15,7 +15,7 @@ Writing CMake scripts for installing C modules without dependenies is very strai
 
 - Write commands for installing module and other files
 
-For example here is the CMake script for building the [LPeg](/Dists/lpeg) module:
+For example here is the CMake script for building the [LPeg](https://github.com/LuaDist/lpeg/blob/master/CMakeLists.txt) module:
 
 	# Define projects name
 	# The C tells CMAKE to check for C compilers
