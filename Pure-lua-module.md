@@ -6,7 +6,7 @@ All you have to do is:
 
 - define project name - usually the name of the module.
 
-- include dist.cmake - this file provides macros relevant to LuaDist and will set up all variables that contain instalation paths.
+- include [dist.cmake](https://github.com/LuaDist/luadist/blob/master/dist.cmake) - this file provides macros relevant to LuaDist and will set up all variables that contain instalation paths.
 
 - write commands for installing module's files.
 
@@ -56,6 +56,6 @@ If you want to install a lua based application into INSTALL_BIN please mind the 
 
 - Install programs using the following syntax:
 
-	INSTALL (PROGRAMS file DESTINATION ${INSTALL_BIN})
+		INSTALL (PROGRAMS file DESTINATION ${INSTALL_BIN})
 
 - Do not use .lua suffix
