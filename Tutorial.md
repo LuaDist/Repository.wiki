@@ -33,7 +33,7 @@ Installing files using these paths is usually done as follows:
 	INSTALL(FILES etc/strict.lua DESTINATION ${INSTALL_LMOD})
 	INSTALL(DIRECTORY doc/ DESTINATION ${INSTALL_DOC})
 
-For convenience we provide this defaults and few useful macros in a CMake include file called [dist.cmake](https://github.com/LuaDist/luadist/blob/master/dist.cmakee).
+For convenience we provide this defaults and few useful macros in a CMake include file called [dist.cmake](https://github.com/LuaDist/luadist/blob/master/dist.cmake).
 
 Other conventions.
 ------------------
