@@ -78,7 +78,7 @@ Using the REQUIRED directive the external dependency must be found if it is not 
 ### Searching for depencencies
 If you need to find an external dependency that is not already included in CMake FIND_PACKAGE functionality, you can write a find script similar to those installed by CMake - they are well documented.
 	
-You do this by searching for headers and libraries with two commands. E.g. for the [lmapm](/Dists/lmapm) module we need to find [mapm](/Dists/mapm) library and mapm header:
+You do this by searching for headers and libraries with two commands. E.g. for the [lmapm](https://github.com/LuaDist/lmapm/blob/master/CMakeLists.txt) module we need to find [mapm](https://github.com/LuaDist/mapm/blob/master/CMakeLists.txt) library and mapm header:
 	
 	# search for m_apm.h header and store the path to this header into MAPM_INCLUDE_DIR variable
 	FIND_PATH(MAPM_INCLUDE_DIR NAMES m_apm.h) 
