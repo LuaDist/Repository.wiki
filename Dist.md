@@ -1,4 +1,4 @@
-Dist file format.
+Dist file format
 =================
 
 Structure and naming convention.
