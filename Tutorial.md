@@ -49,11 +49,11 @@ Creating Modules
 
 Writing CMake build scripts is usually easy, but it depends on what we want to build and install. Most modules can be categorized into the following categories with increasing complexity:
 
-1. [Pure Lua module](Pure_Lua_Module) - Easiest to build and install are pure Lua or C-based modules with no dependencies.
+1. [Pure Lua module](Pure-lua-module) - Easiest to build and install are pure Lua or C-based modules with no dependencies.
 
-2. [C-based Lua module](C_Module) - Buiding C-based Lua modules that do not need external dependencies is easy when using the provided macro.
+2. [C-based Lua module](C-module) - Buiding C-based Lua modules that do not need external dependencies is easy when using the provided macro.
 
-3. [C-based Lua module with external dependencies](C_Module_with_Dependencies) - Buiding C-based Lua modules that depend on external libraries requires to instruct CMake to find and use thes libraries. This is a bit more complicated than building pure Lua or C-based modules with no dependencies, but doable for everyone with minimum
+3. [C-based Lua module with external dependencies](C-module-with-dependencies) - Buiding C-based Lua modules that depend on external libraries requires to instruct CMake to find and use thes libraries. This is a bit more complicated than building pure Lua or C-based modules with no dependencies, but doable for everyone with minimum
 programming skills and no CMake knowledge.
 
 4. [Building libraries](Libraries) - Most difficult are situations when you must build the external dependencies yourself, which is often the case when these external libraries are not provided by system or package manager. Writing a CMake script to build external dependencies often needs a good understanding of make tools (autoconf, automake, etc.) or a good documentation with detailed description of build steps.
