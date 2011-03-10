@@ -7,6 +7,7 @@ Clone the Bootstrap repository
 ----------------
 
 	> git clone git://github.com/LuaDist/Bootstrap.git
+	> cd Bootstrap
 	> git submodule init
 	> git submodule update
 
