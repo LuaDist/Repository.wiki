@@ -10,10 +10,9 @@ Following variables in the configuration file affect the behavior of LuaDist.
 
 - **binary** - _true_ by default. Allows the use of binary dists. This should be disabled in source only distribution. Enabled in binary distribution.
 - **source** - _true_ by default. Allows the use of souce dists. This will allow LuaDist to build modules from source, requires a C compiler and CMake to be installed. Source and binary dists can be enabled at the same time, binary packages take precedence.
-This allows you to run applications using: _./start [app]_ without setting up anything.
 - **doc** - _true_ by default. Autogenerate documentation index. Currently not implemented.
 - **test** - _false_ by default. Run tests before installing a dist. Currently not implemented.
-- **debug** - _false_ by default. Enabling debug mode will increase verbosity of LuaDist for easier debugging. When building source dists with debugging enabled, LuaDist will allow you to review each dist configuration befor building using _cmake-gui_.
+- **debug** - _false_ by default. Enabling debug mode will increase verbosity of LuaDist for easier debugging. When building source dists with debugging enabled, LuaDist will allow you to review each dist configuration before building using _ccmake _ or _cmake-gui_.
 - **proxy** - _false_ by default. If you need to use proxy type its address here as string.
 - **timeout** - _10_ by default. Timeout for HTTP fetch function, in seconds.
 
@@ -22,3 +21,9 @@ Repositories
 LuaDist can use local and remote directories as source of dists. Searching is sequential so repositories mentioned first have higher priority than later entries.
 
 - **repo** - List of URLs containing dists. Eg. "file://home/joe/dists", "http://myserver.tld/repo", "file://C:/Dists" etc.
+
+The following rules apply:
+- First repositories have higher priority.
+- Remote http and https repositories need dist.manifest file to work.
+- Local repositories can contain dists in unpacked or packed form.
+- An unpacked dist itself is considered a repository.
