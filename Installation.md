@@ -25,7 +25,7 @@ Once LuaDist is built it will be installed into _\_install_ subdirectory. To tes
 	> cd _install/luadist-*/bin
 	> ./luadist ~/Desktop/LuaJIT install luajit
 	> cd ~/Desktop/LuaJIT/bin
-	> lua -e "print(_VERSION)"
+	> ./lua -e "print(jit.version)"
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory.
 
