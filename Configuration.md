@@ -23,6 +23,7 @@ LuaDist can use local and remote directories as source of dists. Searching is se
 - **repo** - List of URLs containing dists. Eg. "file://home/joe/dists", "http://myserver.tld/repo", "file://C:/Dists" etc.
 
 The following rules apply:
+
 - First repositories have higher priority.
 - Remote http and https repositories need dist.manifest file to work.
 - Local repositories can contain dists in unpacked or packed form.
