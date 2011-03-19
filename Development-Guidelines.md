@@ -19,6 +19,8 @@ LuaDist/Repository
 
 Primary repository that aggregates all module sub-repositories in the distribution. The purpose of this repository is to ease development and generate _dist.manifest_ file for the deployment utility. While working with this repository keep the following in mind:
 
+* ! All Development issues go here.
+   * Issues in other repositories are discouraged.
 * Submodules DO NOT point to master.
    * When working with a repository always check your branch, you may loose your changes.
    * Make sure the repository is up to date.
