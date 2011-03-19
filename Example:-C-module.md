@@ -1,5 +1,5 @@
 Building C modules
-===
+---
 
 Writing CMake scripts for installing C modules without dependenies is very straightforward. The following steps are required:
 
