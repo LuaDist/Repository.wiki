@@ -9,7 +9,9 @@ Commandline interface.
 LuaDist deployment utility itself is implemented as Lua package with a simple API. For convinience a commandline interface is provided. By calling the _./bin/luadist_ script without arguments the following default printout should  help you understand basic functionality provided:
 
 ```sh
-> luadist     
+> luadist
+```
+```text
 LuaDist 1.0.0 - Simple Lua Distribution and Deployment System
 Usage: luadist (depldir) [command] [name] (version) (variables)
 	
