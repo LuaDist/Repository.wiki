@@ -58,7 +58,7 @@ LuaDist deployment directories are self contained and can be moved around withou
 
 What Now ?
 ---------
-For advanced use please see [Configuration](LuaDist: Configuration) and [Use](LuaDist: Use).
+For advanced use please see [[LuaDist: Configuration]] and [[LuaDist: Use]].
 
 Uninstall
 ---------
