@@ -27,28 +27,28 @@ For example here is the CMake script for building the [LPeg](https://github.com/
 	# Include dist.cmake - defines LuaDist related macros and install paths
 	INCLUDE(dist.cmake)
 
-	# creates a Lua module:
+	# create and install a Lua module:
 	# first parameter is module's name (the name that can be required in Lua)
 	# second and following parameters are the source files (here only one file)
 	# last parameter is a .def file for exporting symbols from dll produced by MS compilers
-	ADD_LUA_MODULE(lpeg lpeg.c lpeg.def)
-
+	install_lua_module ( lpeg lpeg.c lpeg.def)
+	install_lua_module ( re re.lua )
+	
 	# adds a test, this is optional
-	ADD_LUA_TEST(test.lua)
+	add_lua_test ( test.lua )
 
-	# install files similarly to pure Lua modules
-	# Notice that the TARGETS install type needs to be used to install modules.
-	INSTALL(TARGETS lpeg DESTINATION ${INSTALL_CMOD})	# TARGETS specifies modules created by ADD_LUA_MODULE macro
-	INSTALL(FILES re.lua DESTINATION ${INSTALL_LMOD})
-	INSTALL(FILES re.html lpeg.html lpeg-128.gif DESTINATION ${INSTALL_DOC})
-	INSTALL(FILES test.lua DESTINATION ${INSTALL_TEST})
+	# Install test
+	install_test ( test.lua )
+
+	# Install documentation
+	install_doc ( re.html lpeg.html lpeg-128.gif )
 
 Notes
 -----
 
 If a module is build from multiple files, e.g. md5 module, the following form can be used:
 
-	# Multiple files in subdirectory
-	ADD_LUA_MODULE(core src/md5.c src/md5lib.c src/md5.def)
+	# Multiple files in subdirectory with link
+	install_lua_module ( other.lib.core src/core.c src/util.c LINK ${SOME_LIB} ${SOME_OTHER_LIB} )
 
 Additionally file paths can be stored as a list in a variable and passed into the macro. You can find out more abut CMake by reading the [full documentation](http://cmake.org/cmake/help/documentation.html).
