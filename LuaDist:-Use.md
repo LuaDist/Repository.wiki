@@ -8,10 +8,8 @@ Commandline interface.
 
 LuaDist deployment utility itself is implemented as Lua package with a simple API. For convinience a commandline interface is provided. By calling the _./bin/luadist_ script without arguments the following default printout should  help you understand basic functionality provided:
 
-```sh
+```console
 > luadist
-```
-```text
 LuaDist 1.0.0 - Simple Lua Distribution and Deployment System
 Usage: luadist (depldir) [command] [name] (version) (variables)
 	
@@ -37,8 +35,6 @@ Example:
         > luadist /nanoki install nanoki 1.10
 
 For additional help invoke
-```
-```sh
 > luadist help command
 ```
 
@@ -49,13 +45,13 @@ One of the most basic operations in LuaDist is to install a dist. LuaDist was de
 
 For example to install md5 into LuaDist you can simply use:
 
-```sh
+```console
 > luadist install md5
 ```
 
 If you would like to install md5 into a separate directory with all its dependencies use:
 
-```sh
+```console
 > luadist /path/to/my_md5 install md5
 ```
 
@@ -68,7 +64,7 @@ Similarly to the install command searching for available modules uses almost exa
 
 For example we can search for any dists that contain _jit_ in their name.
 
-```sh
+```console
 > luadist search jit
 ```
 
@@ -80,7 +76,7 @@ Listing dist information.
 
 Using the info command additional information about deployed and available dists can be obtained.
 
-```sh
+```console
 > luadist info lua
 ```
 
@@ -93,7 +89,7 @@ To obtain binary dist package a _pack_ command is provided. Invoking the command
 
 For example invoking:
 
-```sh
+```console
 > luadist pack lua
 ```
 
