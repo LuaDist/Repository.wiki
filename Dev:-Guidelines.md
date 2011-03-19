@@ -7,7 +7,8 @@ All LuaDist repositories should follow these simple rules.
 * Tags should always follow the version in dist.info.
    * If tag already exists for add an incremental "-1" "-2" .. "-n" suffix to the version tag.
    * No "v" prefix.
-   * _Question: what if the upstream repo already contains version tags? Should they be replaced by LuaDist tags?_
+   * Original repository tags need to be removed. (Fetch changes with --prune --tags)
+      * NOTE: This is still under discussion. Keeping original tags can break automation.
 * Master branch should always point to most recent package version.
 * All new modifications should be developed in branches other than master.
    * Recommended branch names are "packagename-version" or "feature name"
