@@ -21,7 +21,7 @@ Here is an commented example fo the [LuaExpat](https://github.com/LuaDist/luaexp
 project ( luaexpat C )
 
 # Define minimun version of CMAKE for compatibility
-cmake_minumum_required ( VERSION 2.6 )
+cmake_minimum_required ( VERSION 2.6 )
 
 # Include dist.cmake - defines LuaDist related macros and install paths
 include ( dist.cmake )
