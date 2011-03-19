@@ -1,4 +1,4 @@
-Using LuaDist
+Using LuaDist deployment utility
 =====
 
 This page describes the basic use of the command line interface LuaDist provides.
@@ -8,34 +8,35 @@ Commandline interface.
 
 LuaDist deployment utility itself is implemented as Lua package with a simple API. For convinience a commandline interface is provided. By calling the _./bin/luadist_ script without arguments the following default printout should  help you understand basic functionality provided:
 
-	> ./luadist     
-	LuaDist 1.0.0 - Simple Lua Distribution and Deployment System
-	Usage: luadist (depldir) [command] [name] (version) (variables)
+```sh
+> luadist     
+LuaDist 1.0.0 - Simple Lua Distribution and Deployment System
+Usage: luadist (depldir) [command] [name] (version) (variables)
 	
-	where [...] are required and (...) are optional:
-	depldir - Optional path to the deployment directory LuaDist will operate on.
-	command - Specifies the operation to be executed:
-	        help - Display detailed help about command.
-	        install - Install Dist.
-	        remove - Remove Dist.
-	        pack - Pack Dist.
-	        search - Search for Dist.
-	        list - List installed Dists.
-	        info - Show details about installed Dist.
-	        manifest - Generate manifest for web repository.
-	        make - Build and install dist from local directory.
-	name - Dist name (case sensitive), URL or path to dist file.
-	version - Desired version constraints (optional).
-	variables - CMake variables to be passed into the build process (optional).
-	Example:
-	        installing luasocket
-	        > luadist install luasocket
-	        installing nanoki 1.10 to its own deployment directory
-	        > luadist /nanoki install nanoki 1.10
+where [...] are required and (...) are optional:
+depldir - Optional path to the deployment directory LuaDist will operate on.
+command - Specifies the operation to be executed:
+        help - Display detailed help about command.
+        install - Install Dist.
+        remove - Remove Dist.
+        pack - Pack Dist.
+        search - Search for Dist.
+        list - List installed Dists.
+        info - Show details about installed Dist.
+        manifest - Generate manifest for web repository.
+        make - Build and install dist from local directory.
+name - Dist name (case sensitive), URL or path to dist file.
+version - Desired version constraints (optional).
+variables - CMake variables to be passed into the build process (optional).
+Example:
+        installing luasocket
+        > luadist install luasocket
+        installing nanoki 1.10 to its own deployment directory
+        > luadist /nanoki install nanoki 1.10
 
-	For additional help invoke
-	> ./luadist help command
-
+For additional help invoke
+> luadist help command
+```
 
 Installing a dist.
 ------------------
@@ -43,10 +44,16 @@ Installing a dist.
 One of the most basic operations in LuaDist is to install a dist. LuaDist was designed to deploy applications into multiple directories so the first expected argument is a path LuaDist will operate on. This _depldir_ can be existing LuaDist deployment or a new desired deployment directory. When this argument is omitted LuaDist will use deployment directory it resides in.
 
 For example to install md5 into LuaDist you can simply use:
-	> ./luadist install md5
+
+```sh
+> luadist install md5
+```
 
 If you would like to install md5 into a separate directory with all its dependencies use:
-	> ./luadist /path/to/my_md5 md5
+
+```sh
+> luadist /path/to/my_md5 install md5
+```
 
 Restricting the version you desire to install can be achieved by providing the optional _version_ argument. 
 
@@ -57,7 +64,9 @@ Similarly to the install command searching for available modules uses almost exa
 
 For example we can search for any dists that contain _jit_ in their name.
 
-	> ./luadist search jit
+```sh
+> luadist search jit
+```
 
 Searches can be restricted by version constraints but do not allow searching by anything other than dist name at the moment.
 
@@ -67,17 +76,22 @@ Listing dist information.
 
 Using the info command additional information about deployed and available dists can be obtained.
 
-	> ./luadist info lua
+```sh
+> luadist info lua
+```
 
 Will display information about the dist such as: maintainers, authors, source location, dependencies etc.
 	
 Packing dists.
 --------------
 
-To obtain binary dist package a _pack_ command is provided. Invoking the command will pack a dist into an archive inside the current directory.
+To obtain binary dist package a _pack_ command is provided. Invoking the command will pack a dist into an archive inside the current directory. NOTE: this feature requires available zip, it does not install by default.
 
 For example invoking:
-	> ./luadist pack lua
+
+```sh
+> luadist pack lua
+```
 
 This will create dist named appropriately according to the naming conventions, for osx the result may be _lua-5.1.4-Darwin-i386.dist_
 
