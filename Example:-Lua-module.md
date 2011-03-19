@@ -22,7 +22,7 @@ cmake_minimum_required ( VERSION 2.6 )
 include ( dist.cmake )
 
 # All is set up, so install:
-# First argument is the require name. Name used when require is called. Second argument is the source of the module.
+# First argument is the require name. Second argument is the source of the module.
 install_lua_module ( pso pso.lua )
 # or: install_lua_module ( pso.submodule src/pso_submodule.lua )
 # LuaDist will take care of the installation and renaming automatically
