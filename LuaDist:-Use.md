@@ -37,6 +37,8 @@ Example:
         > luadist /nanoki install nanoki 1.10
 
 For additional help invoke
+```
+```sh
 > luadist help command
 ```
 
