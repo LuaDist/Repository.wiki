@@ -21,8 +21,8 @@ LuaDist Features.
 
 Links
 -------
-[[Installation|Installation]]
+[[Installation|LuaDist: Installation]]
 
-[[Use]]
+[[Basic Use|LuaDist: Use]]
 
-[[Tutorials|Tutorial]]
+[[Examples|LuaDist: Tutorial]]
