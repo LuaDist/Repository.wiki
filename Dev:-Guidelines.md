@@ -1,5 +1,3 @@
-Development Guidelines (WIP)
-===
 Repositories
 ---
 
