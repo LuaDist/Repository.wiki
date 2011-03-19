@@ -1,15 +1,16 @@
 Building from source
-====================
+---
 
-WARNING: LuaDist is still in development and may not be in working condition when checking out from development repositories.
+**WARNING:** LuaDist is still in development and may not be in working condition when checking out from development repositories.
 
 Clone the Bootstrap repository
 ----------------
 
-	> git clone git://github.com/LuaDist/Bootstrap.git
-	> cd Bootstrap
-	> git submodule init
-	> git submodule update
+```console
+> git clone git://github.com/LuaDist/Bootstrap.git
+> cd Bootstrap
+> git submodule update --init
+```
 
 Unix, OSX, Linux, Cygwin ...
 ----------------------------
@@ -18,14 +19,18 @@ On most Unix based systems a C compiler, make and CMake need to be installed. Fo
 
 Building LuaDist is simple using the provided _build_ script. Simply extract the sources and run:
 
-	> ./build
+```console
+> ./build
+```
 
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment with LuaJIT in it on the Desktop.
 
-	> cd _install/luadist-*/bin
-	> ./luadist ~/Desktop/LuaJIT install luajit
-	> cd ~/Desktop/LuaJIT/bin
-	> ./lua -e "print(jit.version)"
+```console
+> cd _install/luadist-*/bin
+> ./luadist ~/Desktop/LuaJIT install luajit
+> cd ~/Desktop/LuaJIT/bin
+> ./lua -e "print(jit.version)"
+```
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory.
 
@@ -36,20 +41,24 @@ For building LuaDist on systems running Windows we recommend using the [MinGW](w
 
 Building LuaDist can now be started using the _build.bat_ script. Simply extract sources and run:
 
-	> build.bat
+```console
+> build.bat
+```
 
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment with LuaJIT in it.
 
-	> cd _install/luadist-*/bin
-	> luadist C:/LuaJIT install luajit
-	> cd C:/LuaJIT/bin
-	> ./lua -e "print(jit.version)"
+```console
+> cd _install/luadist-*/bin
+> luadist C:/LuaJIT install luajit
+> cd C:/LuaJIT/bin
+> ./lua -e "print(jit.version)"
+```
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory. 
 
 What Now ?
 ---------
-For advanced use please see [Configuration](Configuration) and [Use](Use).
+For advanced use please see [Configuration](LuaDist: Configuration) and [Use](LuaDist: Use).
 
 Uninstall
 ---------
