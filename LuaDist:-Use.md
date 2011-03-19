@@ -1,8 +1,3 @@
-Using LuaDist deployment utility
-=====
-
-This page describes the basic use of the command line interface LuaDist provides.
-
 Commandline interface.
 ----------
 
