@@ -34,7 +34,7 @@ The following section will describe recommended workflow for LuaDist development
 Step 1. Checkout and work in LuaDist/Repository only.
 
 ```console
-# Checkout the work repository 
+$ # Checkout the work repository 
 $ git clone git://github.com/LuaDist/Repository.git
 $ cd Repository
 ```
@@ -42,7 +42,7 @@ $ cd Repository
 Step 2. Bootstrap LuaDist
 
 ```console
-# You can check out any submodule you want to work on in the same manner
+$ # You can check out any submodule you want to work on in the same manner
 $ git submodule update --init lua luafilesystem luadist md5 luasocket luasec openssl unzip
 $ ./install bootstrap
 $ mv _install LuaDist
@@ -51,7 +51,7 @@ $ mv _install LuaDist
 Step 3. Configure LuaDist to use local Repository as primary dist source
 
 ```console
-# Edit LuaDist config
+$ # Edit LuaDist config
 $ nano LuaDist/lib/lua/dist/config.lua
 ```
 
@@ -74,7 +74,7 @@ Step 4. New modules
 To add a new module first create the repository on github and then add a submodule to Repository as follows:
 
 ```console
-# NOTE: Add READ ONLY URLs so this repository can be checked out by anyone
+$ # NOTE: Add READ ONLY URLs so this repository can be checked out by anyone
 $ git submodule add git://github.com/LuaDist/module.git
 $ cd module
 ```
@@ -92,7 +92,7 @@ This will also look for any dependencies the module has. To reinstall it you can
 ```console
 $ cd module
 $ ../LuaDist/bin/luadist make . -verbose=true
-# Repeat until development is done
+$ # Repeat until development is done
 ```
 
 Step 6. Publishing the module
@@ -100,16 +100,16 @@ Step 6. Publishing the module
 When you are done developing you need to push the work into the module repository and update Repository and its manifest.
 
 ```console
-# Since the repository is readonly we need to change the push path, this will do it for all submodules
+$ # Since the repository is readonly we need to change the push path, this will do it for all submodules
 $ git submodule foreach 'git remote set-url --push origin git@github.com:LuaDist/$path.git'
 $ cd module
-# Add your work
+$ # Add your work
 $ git add ...
-# Commit locally
+$ # Commit locally
 $ git commit -a -m "Commit message"
-# Add version tag if needed
+$ # Add version tag if needed
 $ git tag 0.1
-# publish
+$ # publish
 $ git push
 ```
 
@@ -118,9 +118,9 @@ Step 7. Updating Repository
 Once this is done we need to push Repository changes:
 
 ```console
-# Update manifest (get a coffee)
+$ # Update manifest (get a coffee)
 $ LuaDist/bin/lua manifest.lua
-# Commit and publish
+$ # Commit and publish
 $ git commit -a -m "Added/Updated module"
 $ git push
 ```
