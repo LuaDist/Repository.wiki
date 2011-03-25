@@ -2,8 +2,7 @@
 
 ## Notes on Packages ##
 
-Key:
-
+    Key:
     [G] git branching fixed. https://github.com/LuaDist/Repository/issues#issue/32
 
 <pre>
@@ -198,4 +197,33 @@ Key:
 /LuaDist/xstring
 /LuaDist/zip
 /LuaDist/zlib
+</pre>
+
+## Fixing Git Repositories ##
+
+Example fixing git repo branching -- https://github.com/LuaDist/Repository/issues#issue/32 .
+
+<pre>
+wget --no-check-certificate -P ~ https://github.com/git/git/raw/master/contrib/fast--import/import-tars.perl
+sed -i 's,tar@example.com,,' ~/import-tars.perl  # no author e-mail
+mkdir lalarm && cd lalarm
+# tarball names lack version, so do this
+wget -P 4.0 http://www.tecgraf.puc-rio.br/~lhf/ftp/lua/4.0/alarm.tar.gz
+wget -P 5.0 http://www.tecgraf.puc-rio.br/~lhf/ftp/lua/5.0/lalarm.tar.gz
+wget -P 5.1 http://www.tecgraf.puc-rio.br/~lhf/ftp/lua/5.1/lalarm.tar.gz
+git init
+GIT_AUTHOR_NAME="Luiz Henrique de Figueiredo" ~/import-tars.perl 4.0/alarm.tar.gz 5.0/lalarm.tar.gz 5.1/lalarm.tar.gz
+git tag | xargs git tag -d  # delete auto-created tags, which are poor due to tarball naming
+git branch -m import-tars upstream
+git checkout upstream
+git checkout -b master
+git clone git@github.com:LuaDist/lalarm.git ../lalarm-old
+rm -fr *
+cp -r ../lalarm-old/* .
+git add -A
+git commit --author="Peter Drahoš &lt;...authors-email-here...&gt;"  -m "build: add CMakeLists.txt and related files"
+gitk  # review
+git remote add gh git@github.com:LuaDist/lalarm.git
+git push --all --force gh
+git push gh :v5.1  # e.g. to delete a remote tag
 </pre>
