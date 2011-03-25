@@ -52,7 +52,7 @@
 /LuaDist/lalarm [G]
 /LuaDist/lanes
 /LuaDist/lascii85 [G]
-/LuaDist/lazykit
+/LuaDist/lazykit [G]
 /LuaDist/lbase64 [G]
 /LuaDist/lbc [G]
 /LuaDist/lbci [G]
