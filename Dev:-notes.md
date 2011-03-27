@@ -27,6 +27,7 @@
 /LuaDist/copas
 /LuaDist/cosmo
 /LuaDist/coxpcall
+/LuaDist/curl [G]
 /LuaDist/dado
 /LuaDist/diff
 /LuaDist/diluculum
@@ -73,7 +74,7 @@
 /LuaDist/libjpeg
 /LuaDist/libmng
 /LuaDist/libpng
-/LuaDist/librs232
+/LuaDist/librs232 [G]
 /LuaDist/libsqlite3
 /LuaDist/libtiff
 /LuaDist/libzzip
@@ -96,7 +97,7 @@
 /LuaDist/luacontractor
 /LuaDist/luacov
 /LuaDist/luacrypto
-/LuaDist/luacurl
+/LuaDist/luacurl [G]
 /LuaDist/luadate
 /LuaDist/lua_discount
 /LuaDist/luadist
@@ -143,7 +144,7 @@
 /LuaDist/luaxml
 /LuaDist/lua-xmlreader
 /LuaDist/luaxmlrpc
-/LuaDist/luazip
+/LuaDist/luazip [G]
 /LuaDist/luma
 /LuaDist/lunit
 /LuaDist/lv3 [G]
@@ -226,4 +227,25 @@ gitk  # review
 git remote add gh git@github.com:LuaDist/lalarm.git
 git push --all --force gh
 git push gh :v5.1  # e.g. to delete a remote tag
+</pre>
+
+Example fixing luaforge repos [http://lua-users.org/lists/lua-l/2011-01/msg01234.html]():
+
+<pre>
+git clone https://github.com/luaforge/luazip.git
+cd luazip
+# remove all but given directory from all branches/tags
+git filter-branch --subdirectory-filter luazip -- --all
+# delete original refs backed up
+git for-each-ref --format="%(refname)" refs/original/ | xargs -n 1 git update-ref -d
+# cleanup tags
+git tag v1.2.0 v1_2_0; git tag -d v1_2_0
+git tag v1.2.1 v1_2_1; git tag -d v1_2_1
+git tag v1.2.2 v1_2_2; git tag -d v1_2_2
+git tag v1.2.3 v1_2_3; git tag -d v1_2_3
+git tag --force v1.2.0 b23d94b01be67be8b822747ea246ef115795ea48
+   # fix cvs2svn manufactured commit to create tag
+git remote add gh git@github.com:LuaDist/luazip.git
+git push --force --all
+git push --force --tags
 </pre>
