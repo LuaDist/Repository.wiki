@@ -25,7 +25,7 @@
 /LuaDist/concurrentlua
 /LuaDist/config
 /LuaDist/copas
-/LuaDist/cosmo
+/LuaDist/cosmo [G]
 /LuaDist/coxpcall
 /LuaDist/curl [G]
 /LuaDist/dado
