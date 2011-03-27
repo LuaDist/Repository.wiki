@@ -104,7 +104,7 @@
 /LuaDist/luadist.github.com
 /LuaDist/luadoc
 /LuaDist/luaex
-/LuaDist/luaexpat
+/LuaDist/luaexpat [G]
 /LuaDist/luaffi
 /LuaDist/luafilesystem
 /LuaDist/luafish
