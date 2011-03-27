@@ -119,7 +119,7 @@
 /LuaDist/luajson [G]
 /LuaDist/lualibusb
 /LuaDist/lualnum
-/LuaDist/lualogging
+/LuaDist/lualogging [G]
 /LuaDist/lua-matrix [G]
 /LuaDist/lua_memoryfile
 /LuaDist/luapi
