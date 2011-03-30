@@ -18,7 +18,7 @@
 /LuaDist/cd
 /LuaDist/cd-examples
 /LuaDist/cdlua
-/LuaDist/cgilua
+/LuaDist/cgilua [G]
 /LuaDist/cheese
 /LuaDist/classlib
 /LuaDist/cmake
@@ -98,12 +98,13 @@
 /LuaDist/luacov
 /LuaDist/luacrypto
 /LuaDist/luacurl [G]
+/LuaDist/Lua-cURL [G]
 /LuaDist/luadate
 /LuaDist/lua_discount
 /LuaDist/luadist
 /LuaDist/luadist.github.com
 /LuaDist/luadoc
-/LuaDist/luaex
+/LuaDist/luaex [G]
 /LuaDist/luaexpat [G]
 /LuaDist/luaffi
 /LuaDist/luafilesystem
@@ -151,7 +152,7 @@
 /LuaDist/lzlib
 /LuaDist/mapm
 /LuaDist/markdown
-/LuaDist/md5
+/LuaDist/md5 [G]
 /LuaDist/metalua
 /LuaDist/mixlua
 /LuaDist/numlua
