@@ -24,9 +24,9 @@
 /LuaDist/cmake
 /LuaDist/concurrentlua
 /LuaDist/config
-/LuaDist/copas
+/LuaDist/copas [G]
 /LuaDist/cosmo [G]
-/LuaDist/coxpcall
+/LuaDist/coxpcall [G]
 /LuaDist/curl [G]
 /LuaDist/dado
 /LuaDist/diff
@@ -60,7 +60,7 @@
 /LuaDist/lclomplex
 /LuaDist/lcms
 /LuaDist/lcms2
-/LuaDist/leg
+/LuaDist/leg [G]
 /LuaDist/lemock
 /LuaDist/lgdbm [G]
 /LuaDist/lgpc [G]
@@ -174,7 +174,7 @@
 /LuaDist/saci
 /LuaDist/scintilla
 /LuaDist/scite
-/LuaDist/shake
+/LuaDist/shake [G]
 /LuaDist/simulua
 /LuaDist/slncrypto
 /LuaDist/slnunicode
