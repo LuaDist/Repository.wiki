@@ -7,9 +7,8 @@ Clone the Bootstrap repository
 ----------------
 
 ```console
-> git clone git://github.com/LuaDist/Bootstrap.git
-> cd Bootstrap
-> git submodule update --init
+> git clone git://github.com/LuaDist/bootstrap.git
+> cd bootstrap
 ```
 
 Unix, OSX, Linux, Cygwin ...
@@ -20,16 +19,16 @@ On most Unix based systems a C compiler, make and CMake need to be installed. Fo
 Building LuaDist is simple using the provided _build_ script. Simply extract the sources and run:
 
 ```console
-> ./build
+> ./bootstrap
 ```
 
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment with LuaJIT in it on the Desktop.
 
 ```console
 > cd _install/luadist-*/bin
-> ./luadist ~/Desktop/LuaJIT install luajit
+> ./luadist ~/Desktop/my_lua install lua luasocket md5
 > cd ~/Desktop/LuaJIT/bin
-> ./lua -e "print(jit.version)"
+> ./lua -e "require 'socket'"
 ```
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory.
@@ -42,16 +41,16 @@ For building LuaDist on systems running Windows we recommend using the [MinGW](w
 Building LuaDist can now be started using the _build.bat_ script. Simply extract sources and run:
 
 ```console
-> build.bat
+> bootstrap.bat
 ```
 
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment with LuaJIT in it.
 
 ```console
 > cd _install/luadist-*/bin
-> luadist C:/LuaJIT install luajit
+> luadist C:/my_lua install lua luasocket md5
 > cd C:/LuaJIT/bin
-> ./lua -e "print(jit.version)"
+> ./lua -e "require 'md5'"
 ```
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory. 
