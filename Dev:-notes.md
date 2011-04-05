@@ -7,7 +7,7 @@
 
 <pre>
 /LuaDist/abelhas [G]
-/LuaDist/alien
+/LuaDist/alien [G]
 /LuaDist/batteries
 /LuaDist/bin2clua
 /LuaDist/bitlib
