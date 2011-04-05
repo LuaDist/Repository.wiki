@@ -6,7 +6,7 @@
     [G] git branching fixed. https://github.com/LuaDist/Repository/issues#issue/32
 
 <pre>
-/LuaDist/abelhas
+/LuaDist/abelhas [G]
 /LuaDist/alien
 /LuaDist/batteries
 /LuaDist/bin2clua
@@ -19,7 +19,7 @@
 /LuaDist/cd-examples
 /LuaDist/cdlua
 /LuaDist/cgilua [G]
-/LuaDist/cheese
+/LuaDist/cheese [G]
 /LuaDist/classlib
 /LuaDist/cmake
 /LuaDist/concurrentlua
@@ -33,7 +33,7 @@
 /LuaDist/diluculum
 /LuaDist/dist
 /LuaDist/epeg
-/LuaDist/etree
+/LuaDist/etree [G]
 /LuaDist/fcgi
 /LuaDist/freeglut
 /LuaDist/genx
@@ -95,7 +95,7 @@
 /LuaDist/lua-colors [G]
 /LuaDist/luacom [G]
 /LuaDist/luacontractor
-/LuaDist/luacov
+/LuaDist/luacov [G]
 /LuaDist/luacrypto
 /LuaDist/luacurl [G]
 /LuaDist/Lua-cURL [G]
