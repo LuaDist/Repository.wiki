@@ -136,7 +136,7 @@
 /LuaDist/luasql-sqlite
 /LuaDist/luasql-sqlite3
 /LuaDist/lua-stdlib [G]
-/LuaDist/luasys
+/LuaDist/luasys [G] - (note: user's github page is empty https://github.com/tnodir/luasys and not currently forked )
 /LuaDist/luatask
 /LuaDist/lua_tinycdb
 /LuaDist/luatokenf
