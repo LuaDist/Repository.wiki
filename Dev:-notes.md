@@ -42,7 +42,7 @@
 /LuaDist/gpc
 /LuaDist/gsl
 /LuaDist/gslshell
-/LuaDist/gzio
+/LuaDist/gzio [G]
 /LuaDist/im
 /LuaDist/imlua
 /LuaDist/iup
