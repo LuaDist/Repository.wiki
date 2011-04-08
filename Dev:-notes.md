@@ -96,7 +96,7 @@
 /LuaDist/luacom [G]
 /LuaDist/luacontractor
 /LuaDist/luacov [G]
-/LuaDist/luacrypto
+/LuaDist/luacrypto [G]
 /LuaDist/luacurl [G]
 /LuaDist/Lua-cURL [G]
 /LuaDist/luadate
