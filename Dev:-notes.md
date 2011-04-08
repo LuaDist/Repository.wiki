@@ -20,7 +20,7 @@
 /LuaDist/cdlua
 /LuaDist/cgilua [G]
 /LuaDist/cheese [G]
-/LuaDist/classlib
+/LuaDist/classlib [G]
 /LuaDist/cmake
 /LuaDist/concurrentlua
 /LuaDist/config
@@ -28,7 +28,7 @@
 /LuaDist/cosmo [G]
 /LuaDist/coxpcall [G]
 /LuaDist/curl [G]
-/LuaDist/dado
+/LuaDist/dado [G]
 /LuaDist/diff
 /LuaDist/diluculum
 /LuaDist/dist
@@ -82,7 +82,7 @@
 /LuaDist/lmapm [G]
 /LuaDist/lmathx [G]
 /LuaDist/lmock
-/LuaDist/loop
+/LuaDist/loop [G]
 /LuaDist/lpack [G]
 /LuaDist/lpc
 /LuaDist/lpeg
