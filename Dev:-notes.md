@@ -87,7 +87,7 @@
 /LuaDist/lpc
 /LuaDist/lpeg
 /LuaDist/lrandom [G]
-/LuaDist/lrexlib
+/LuaDist/lrexlib [G]
 /LuaDist/lsqlite3
 /LuaDist/lua
 /LuaDist/luabind
