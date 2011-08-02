@@ -14,7 +14,7 @@ Clone the Bootstrap repository
 Unix, OSX, Linux, Cygwin ...
 ----------------------------
 
-On most Unix based systems a C compiler, make and CMake need to be installed. For Debian based Linux distribution this means to install _gcc_, _make_ and _cmake_ packages.
+On most Unix based systems a C compiler, make and CMake 2.8.4+ need to be installed. For Debian based Linux distribution this means to install _gcc_, _make_ and _cmake_ packages.
 
 Building LuaDist is simple using the provided _build_ script. Simply extract the sources and run:
 
