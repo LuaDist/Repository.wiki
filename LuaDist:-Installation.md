@@ -1,13 +1,14 @@
-Building from source
+Obtaining LuaDist
 ---
 
-**WARNING:** LuaDist is still in development and may not be in working condition when checking out from development repositories.
+Stable releases of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
 
 Clone the Bootstrap repository
 ----------------
 
 ```console
 > git clone git://github.com/LuaDist/bootstrap.git
+> git submodule update --init
 > cd bootstrap
 ```
 
@@ -22,12 +23,12 @@ Building LuaDist is simple using the provided _build_ script. Simply extract the
 > ./bootstrap
 ```
 
-Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment with LuaJIT in it on the Desktop.
+Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment on the Desktop.
 
 ```console
 > cd _install/luadist-*/bin
 > ./luadist ~/Desktop/my_lua install lua luasocket md5
-> cd ~/Desktop/LuaJIT/bin
+> cd ~/Desktop/my_lua/bin
 > ./lua -e "require 'socket'"
 ```
 
@@ -44,13 +45,13 @@ Building LuaDist can now be started using the _build.bat_ script. Simply extract
 > bootstrap.bat
 ```
 
-Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment with LuaJIT in it.
+Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment.
 
 ```console
-> cd _install/luadist-*/bin
-> luadist C:/my_lua install lua luasocket md5
-> cd C:/LuaJIT/bin
-> ./lua -e "require 'md5'"
+> cd _install\luadist-*/bin
+> luadist C:\my_lua install lua luasocket md5
+> cd C:\my_lua\bin
+> lua -e "require 'md5'"
 ```
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory. 
