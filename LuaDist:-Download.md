@@ -1,1 +1,1 @@
-LuaDist is still under development and no stable version has been released yet. If you would like to try the development version of LuaDist please refer to the [Install](LuaDist: Install) instructions.
+LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository). Binary releases are only provided for Windows-x86, Darwin-i386 and Darwin-x86_64. On other platforms please build from source by following the  [[LuaDist: Installation]] instructions.
