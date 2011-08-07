@@ -6,6 +6,8 @@ Stable releases (source and binary) of LuaDist can be downloaded from the [Downl
 Clone the Bootstrap repository
 ----------------
 
+If you are feeling adventurous you can also try using the development repository of the install process instead of using downloaded sources.
+
 ```console
 > git clone git://github.com/LuaDist/bootstrap.git
 > git submodule update --init
@@ -20,6 +22,7 @@ On most Unix based systems a C compiler, make and CMake 2.8.4+ need to be instal
 Building LuaDist is simple using the provided _build_ script. Simply extract the sources and run:
 
 ```console
+> cd unpacked/uadist
 > ./bootstrap
 ```
 
@@ -42,6 +45,7 @@ For building LuaDist on systems running Windows we recommend using the [MinGW](w
 Building LuaDist can now be started using the _build.bat_ script. Simply extract sources and run:
 
 ```console
+> cd unpacked\luadist
 > bootstrap.bat
 ```
 
