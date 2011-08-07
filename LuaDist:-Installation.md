@@ -3,7 +3,7 @@ Obtaining LuaDist
 
 Stable releases (source and binary) of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
 
-Clone the Bootstrap repository
+Clone the Bootstrap repository (optional)
 ----------------
 
 If you are feeling adventurous you can also try using the development repository of the install process instead of using downloaded sources.
