@@ -18,14 +18,15 @@ Source code repositories of existing projects are imported into LuaDist as follo
 All LuaDist repositories should follow these simple rules.
 
 * Tags should always follow the version in dist.info.
-   * If tag already exists for add an incremental "-1" "-2" .. "-n" suffix to the version tag.
-   * No "v" prefix. (DM: why?)
-   * Do not tag development versions.
-   * Original repository tags need to be removed. (Fetch changes with --prune --tags)
-      * NOTE: This is still under discussion. Keeping original tags can break automation.
-* Master branch should always point to most recent package version.
+   * If tag already exists for add an incremental "-1" "-2" .. "-n" suffix to the version tag, re-tagging is ok.
+   * Delete tags not pointing to LuaDist release. Use version number as in dist.info without "v" prefix.
+      * Do not tag development versions. LuaDist provides "scm" modules that always point to "master".
+      * NOTE: 
+* Master branch should always point to most recent package source version.
+* Binaries are committed into orphan branches that follow Arch-type name convention.
 * All new modifications should be developed in branches other than master.
    * Recommended branch names are "packagename-version" or "feature name"
+   * If possible develop in cloned repository and push everything once done or submit pull request.
 
 LuaDist/Repository
 ---
@@ -52,13 +53,16 @@ $ git clone git://github.com/LuaDist/Repository.git
 $ cd Repository
 ```
 
-Step 2. Bootstrap LuaDist
+Step 2. Bootstrap LuaDist from Repository
 
 ```console
 $ # You can check out any submodule you want to work on in the same manner
-$ git submodule update --init lua luafilesystem luadist md5 luasocket luasec openssl unzip
+$ git submodule update --init bootstrap
+$ cd bootstrap && git submodule update --init bootstrap
+$ cd ..
 $ ./install bootstrap
-$ mv _install LuaDist
+$ cd _install
+$ bin/luadist
 ```
 
 Step 3. Configure LuaDist to use local Repository as primary dist source
@@ -73,8 +77,8 @@ Add path to the local repository as follows:
 ```lua
 -- URLs of repositories to search for dists. http:// or file:// URLs are cecognized atm.
 repo = {
-	--- Use local repo to speed things
-	"file:///home/myself/luadist/Repository/",
+	--- Use local repo to speed things (NOTE: no tailing slash)
+	"file:///home/myself/luadist/Repository",
 	--- Official repo
 	"https://github.com/LuaDist/Repository/raw/master/"
 }
@@ -124,6 +128,7 @@ $ # Add version tag if needed
 $ git tag 0.1
 $ # publish
 $ git push
+$ git push --tags
 ```
 
 Step 7. Updating Repository
@@ -134,7 +139,7 @@ Once this is done we need to push Repository changes:
 $ # Update manifest (get a coffee)
 $ LuaDist/bin/lua manifest.lua
 $ # Commit and publish
-$ git commit -a -m "Added/Updated module"
+$ git commit dist.manifest -m "Added/Updated module"
 $ git push
 ```
 
