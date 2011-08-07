@@ -27,3 +27,17 @@ The following rules apply:
 * Remote http and https repositories need dist.manifest file to work.
 * Local repositories can contain dists in unpacked or packed form.
 * An unpacked dist itself is considered a repository.
+
+Provides
+--------
+
+Packages installed by the host system can be entered into the "provides" section of the configuration. This informs LuaDist which modules to ignore when resolving dependencies. For example you can have lua installed in your system, adding "lua-5.1.4" into the provides table will ensure that the system  package will be used. This feature is usefull when dealing with complex modules such ad Qt or working around missing/broken modules in LuaDist.
+
+CLI Override
+------------
+
+Any LuaDist configuration option can be set up from the command-line interface. Lists and even CMake variables can be defined as follows:
+
+```console
+> bin/luadist _test install luadist -source=true -binary=false -provides="lua-5.1.4,luasocket-3, luafilesystem-6" --repo="file:///test/repo" -DCMAKE_BUILD_TYPE="Debug"
+```
