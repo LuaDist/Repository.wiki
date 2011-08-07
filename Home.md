@@ -21,6 +21,8 @@ LuaDist Features.
 
 Links
 -------
+[Downloads](https://github.com/LuaDist/Repository/downloads)
+
 [[Installation|LuaDist: Installation]]
 
 [[Basic Use|LuaDist: Use]]
