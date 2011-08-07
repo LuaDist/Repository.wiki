@@ -1,7 +1,7 @@
 Obtaining LuaDist
 ---
 
-Stable releases of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
+Stable releases (source and binary) of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
 
 Clone the Bootstrap repository
 ----------------
@@ -12,7 +12,7 @@ Clone the Bootstrap repository
 > cd bootstrap
 ```
 
-Unix, OSX, Linux, Cygwin ...
+Building on Unix, OSX, Linux, Cygwin ...
 ----------------------------
 
 On most Unix based systems a C compiler, make and CMake 2.8.4+ need to be installed. For Debian based Linux distribution this means to install _gcc_, _make_ and _cmake_ packages.
@@ -34,7 +34,7 @@ Once LuaDist is built it will be installed into _\_install_ subdirectory. To tes
 
 LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory.
 
-Windows MinGW (Recommended)
+Building on Windows MinGW (Recommended)
 ---------------------------
 
 For building LuaDist on systems running Windows we recommend using the [MinGW](www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks.
