@@ -47,7 +47,7 @@ For example to install md5 into LuaDist you can simply use:
 If you would like to install md5 and luasocket into a separate directory with all its dependencies with verbose output then use:
 
 ```console
-> luadist /path/to/my_md5 install md5 luasocket -verbose=true
+> luadist /path/to/install install md5 luasocket -verbose=true
 ```
 
 Restricting the version you desire to install can be achieved by providing the optional _version_ argument. 
