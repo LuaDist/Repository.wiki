@@ -52,7 +52,7 @@ Building LuaDist can now be started using the _build.bat_ script. Simply extract
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment.
 
 ```console
-> cd _install\luadist-*/bin
+> cd _install\bin
 > luadist C:\my_lua install lua luasocket md5
 > cd C:\my_lua\bin
 > lua -e "require 'md5'"
@@ -65,7 +65,7 @@ What Now ?
 For advanced use please see [[LuaDist: Configuration]] and [[LuaDist: Use]]. To install most commonly used modules you can try installing the batteries meta-package:
 
 ```console
-> cd _install\luadist-*/bin
+> cd _install\bin
 > luadist C:\batteries install batteries
 > cd C:\batteries\bin
 > wxlua
