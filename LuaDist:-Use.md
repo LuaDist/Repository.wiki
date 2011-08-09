@@ -60,7 +60,9 @@ Similarly to the install command searching for available modules uses almost exa
 For example we can search for any dists that contain _jit_ in their name.
 
 ```console
-> luadist search jit
+> luadist search
+> luadist search *socket
+> luadist search lua*
 ```
 
 Searches can be restricted by version constraints but do not allow searching by anything other than dist name at the moment.
