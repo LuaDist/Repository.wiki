@@ -62,7 +62,14 @@ LuaDist deployment directories are self contained and can be moved around withou
 
 What Now ?
 ---------
-For advanced use please see [[LuaDist: Configuration]] and [[LuaDist: Use]].
+For advanced use please see [[LuaDist: Configuration]] and [[LuaDist: Use]]. To install most commonly used modules you can try installing the batteries meta-package:
+
+```console
+> cd _install\luadist-*/bin
+> luadist C:\batteries install batteries
+> cd C:\batteries\bin
+> wxlua
+```
 
 Uninstall
 ---------
