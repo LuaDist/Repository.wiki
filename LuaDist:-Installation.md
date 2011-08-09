@@ -22,7 +22,6 @@ On most Unix based systems a C compiler, make and CMake 2.8.4+ need to be instal
 Building LuaDist is simple using the provided _build_ script. Simply extract the sources and run:
 
 ```console
-> cd unpacked/uadist
 > ./bootstrap
 ```
 
