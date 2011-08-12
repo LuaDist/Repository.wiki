@@ -24,22 +24,21 @@ Building on unix/linux/cygwin/osx:
 ```console
  > cmake .. -DCMAKE_INSTALL_PREFIX=../_install - 
 DCMAKE_BUILD_TYPE=Release
- > cmake --build .
+ > cmake --build . --target install
 ```
 
 Building on Windows (start from initialized compiler environment):
 
 ```console
  > cmake .. -G "NMake Makefiles" -DCMAKE_INSTALL_PREFIX=../_install -DCMAKE_BUILD_TYPE=Debug
- > cmake --build .
+ > cmake --build . --target install
 ```
 
 Building on Windows using MinGW (recommended)
 
 ```console
  > cmake .. -G "MinGW Makefiles"
- > cmake --build .
+ > cmake --build . --target install
 ```
 
 Generally CMake builds are very flexible and many aspects of the build can be configured using the -D[CMAKE_VARIABLE] syntax. Alternatively you can use ccmake/cmake-gui instead of cmake that allows you to interactively set any other variables of the build.
-
