@@ -70,6 +70,10 @@ For advanced use please see [[LuaDist: Configuration]] and [[LuaDist: Use]]. To 
 > wxlua
 ```
 
+Manual Installation (without the luadist tool)
+----
+Please see [[LuaDist:-Manual-Installation]].
+
 Uninstall
 ---------
 
