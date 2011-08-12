@@ -17,7 +17,7 @@ In order to keep the source clean we will prepare a build directory, this practi
  > cd _build
 ```
 
-Now CMake can be used to generate make/nmake or IDE project files (check cmake --help listing an its -G options available on your system). I will show the use of make and nmake command line builds. Additional variables can be set to control the build, for example we want to install into ../_install directory.
+Now CMake can be used to generate make/nmake or IDE project files (check cmake --help listing an its -G options available on your system). Additional variables can be set to control the build, for example we want to install into ../_install directory.
 
 Building on unix/linux/cygwin/osx:
 
