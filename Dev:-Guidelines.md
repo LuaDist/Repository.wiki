@@ -58,7 +58,7 @@ Step 2. Bootstrap LuaDist from Repository
 ```console
 $ # You can check out any submodule you want to work on in the same manner
 $ git submodule update --init bootstrap
-$ cd bootstrap && git submodule update --init bootstrap
+$ cd bootstrap && git submodule update --init
 $ cd ..
 $ ./install bootstrap
 $ cd _install
