@@ -10,8 +10,8 @@ If you are feeling adventurous you can also try using the development repository
 
 ```console
 > git clone git://github.com/LuaDist/bootstrap.git
-> git submodule update --init
 > cd bootstrap
+> git submodule update --init
 ```
 
 Building on Unix, OSX, Linux, Cygwin ...
@@ -28,7 +28,7 @@ Building LuaDist is simple using the provided _build_ script. Simply extract the
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment on the Desktop.
 
 ```console
-> cd _install/luadist-*/bin
+> cd _install/bin
 > ./luadist ~/Desktop/my_lua install lua luasocket md5
 > cd ~/Desktop/my_lua/bin
 > ./lua -e "require 'socket'"
