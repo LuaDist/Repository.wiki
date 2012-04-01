@@ -21,6 +21,8 @@ LuaDist Features.
 
 Links
 -------
+[Google Group](https://groups.google.com/forum/#!forum/luadist)
+
 [Downloads](https://github.com/LuaDist/Repository/downloads)
 
 [[Installation|LuaDist: Installation]]
