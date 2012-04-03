@@ -23,6 +23,8 @@ Links
 -------
 [Google Group](https://groups.google.com/forum/#!forum/luadist)
 
+[[Repository State|LuaDist: Status]]
+
 [Downloads](https://github.com/LuaDist/Repository/downloads)
 
 [[Installation|LuaDist: Installation]]
