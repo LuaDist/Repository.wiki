@@ -1,7 +1,7 @@
 Commandline interface.
 ----------
 
-LuaDist deployment utility itself is implemented as Lua package with a simple API. For convinience a commandline interface is provided. By calling the _./bin/luadist_ script without arguments the following default printout should  help you understand basic functionality provided:
+LuaDist deployment utility itself is implemented as Lua package with a simple API. For convenience a commandline interface is provided. By calling the _./bin/luadist_ script without arguments the following default printout should help you understand basic functionality provided:
 
 ```console
 > luadist
