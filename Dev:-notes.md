@@ -206,7 +206,7 @@
 Example fixing git repo branching -- https://github.com/LuaDist/Repository/issues#issue/32 .
 
 <pre>
-wget --no-check-certificate -P ~ https://github.com/git/git/raw/master/contrib/fast--import/import-tars.perl
+wget --no-check-certificate -P ~ https://github.com/git/git/raw/master/contrib/fast-import/import-tars.perl
 sed -i 's,tar@example.com,,' ~/import-tars.perl  # no author e-mail
 mkdir lalarm && cd lalarm
 # tarball names lack version, so do this
