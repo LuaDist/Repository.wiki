@@ -4,7 +4,7 @@ Obtaining LuaDist
 Stable releases (source and binary) of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
 
 
-Ubuntu One Liner
+Unix One Liner
 ------------
 
 For the lazy.
