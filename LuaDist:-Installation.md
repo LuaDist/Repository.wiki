@@ -4,10 +4,10 @@ Obtaining LuaDist
 Stable releases (source and binary) of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
 
 
-Unix/Linux/OSX One Liner
+Unix/Linux/OSX One Liner including batteries package
 ------------
 
-For the lazy.
+For the lazy. Takes a while .. you can get a coffee.
 
 ```bash
 echo "$(curl -fksSL https://raw.github.com/gist/2394281/luadist.sh)" | bash
