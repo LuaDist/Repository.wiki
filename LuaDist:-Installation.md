@@ -10,7 +10,7 @@ Ubuntu One Liner
 For the lazy.
 
 ```bash
-echo "$(/usr/bin/curl -fksSL https://raw.github.com/gist/2394281/c5f6d80242af68465a56615a4ce00114df99d171/luadist.sh)" | bash
+echo "$(curl -fksSL https://raw.github.com/gist/2394281/c5f6d80242af68465a56615a4ce00114df99d171/luadist.sh)" | bash
 ```
 
 Clone the Bootstrap repository (optional)
