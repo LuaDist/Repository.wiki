@@ -7,7 +7,7 @@ Stable releases (source and binary) of LuaDist can be downloaded from the [Downl
 Unix/Linux/OSX One Liner including batteries package
 ------------
 
-For the lazy. Takes a while .. you can get a coffee. Oh, and you need XCode and [CMake](http://www.cmake.org).
+For the lazy. Takes a while .. you can get a coffee. Oh, and you need XCode/Build Tools and [CMake](http://www.cmake.org).
 
 ```bash
 echo "$(curl -fksSL https://raw.github.com/gist/2394281/luadist.sh)" | bash
