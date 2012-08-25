@@ -4,9 +4,7 @@ Building C modules with Dependencies
 CMake scripts can search for required files and libraries when building to satisfy the modules dependencies. Dependencies can be provided by LuaDist itself or by other means, for example by using the host operating system package manager. The following steps are usually needed to build modules with dependencies:
 
 - Define project name - usually the name of the module.
-- Include [dist.cmake](https://github.com/LuaDist/luadist/blob/master/dist.cmake).
-	- This file will set up all variables that contain instalation paths recommended to be used with LuaDist.
-	- Additionally it will define a helper macro for creating Lua C-based modules.
+- Copy the cmake macro folder directory from [our utilities](https://github.com/LuaDist/_util/) 
 - Instruct CMake to search for dependencies.
 - Check if all external dependenies were found.
 - Create a module using the provided macro.
@@ -21,10 +19,12 @@ Here is an commented example fo the [LuaExpat](https://github.com/LuaDist/luaexp
 project ( luaexpat C )
 
 # Define minimun version of CMAKE for compatibility
-cmake_minimum_required ( VERSION 2.6 )
+cmake_minimum_required ( VERSION 2.8 )
 
 # Include dist.cmake - defines LuaDist related macros and install paths
+# Also include lua macros
 include ( dist.cmake )
+include ( lua )
 
 # LuaExpat needs Lua but that dependency is conveniently provided by the macros. 
 # Additionally luaexpat depends on the Expat library so lets search for it
@@ -79,6 +79,8 @@ Please see into CMake's find scripts what they define, because there are often m
 	
 Using the REQUIRED directive the external dependency must be found if it is not found, then the build process will fail with an error message.
 
+If the find modules you need are not distributed with CMake you can add your own into the cmake folder. Including dist.cmake will allow you to transparently use `find_package` with your find modules.
+
 ### Searching for depencencies
 If you need to find an external dependency that is not already included in CMake FIND_PACKAGE functionality, you can write a find script similar to those installed by CMake - they are well documented.
 	
@@ -94,4 +96,3 @@ find_library ( MAPM_LIBRARY NAMES mapm libmapm )
 ```
 
 See CMake's documentation and existing find scripts in CMake for details.
-
