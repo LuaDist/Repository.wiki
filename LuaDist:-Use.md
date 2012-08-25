@@ -5,38 +5,34 @@ LuaDist deployment utility itself is implemented as Lua package with a simple AP
 
 ```console
 > luadist
-LuaDist 1.0.0 - Simple Lua Distribution and Deployment System
-Usage: luadist (depldir) [command] [name] (version) (variables)
-	
-where [...] are required and (...) are optional:
-depldir - Optional path to the deployment directory LuaDist will operate on.
-command - Specifies the operation to be executed:
-        help - Display detailed help about command.
-        install - Install Dist.
-        remove - Remove Dist.
-        pack - Pack Dist.
-        search - Search for Dist.
-        list - List installed Dists.
-        info - Show details about installed Dist.
-        manifest - Generate manifest for web repository.
-        make - Build and install dist from local directory.
-name - Dist name (case sensitive), URL or path to dist file.
-version - Desired version constraints (optional).
-variables - CMake variables to be passed into the build process (optional).
-Example:
-        installing luasocket
-        > luadist install luasocket
-        installing nanoki 1.10 to its own deployment directory
-        > luadist /nanoki install nanoki 1.10
+LuaDist-git 0.1.13 - Lua package manager for the LuaDist deployment system.
+Released under the MIT License. See https://github.com/luadist/luadist-git
 
-For additional help invoke
-> luadist help command
+Usage: luadist [DEPLOYMENT_DIRECTORY] <COMMAND> [ARGUMENTS...] [-VARIABLES...]
+
+    Commands:
+
+        help      - print this help
+        install   - install modules
+        remove    - remove modules
+        refresh   - update information about modules in repositories
+        list      - list installed modules
+        info      - show information about modules
+        search    - search repositories for modules
+        fetch     - download modules
+        make      - manually deploy modules from local paths
+        selftest  - run the selftest of LuaDist
+
+    To get help on specific command, run:
+
+        luadist help <COMMAND>
+
 ```
 
 Installing a dist.
 ------------------
 
-One of the most basic operations in LuaDist is to install a dist. LuaDist was designed to deploy applications into multiple directories so the first expected argument is a path LuaDist will operate on. This _depldir_ can be existing LuaDist deployment or a new desired deployment directory. When this argument is omitted LuaDist will use deployment directory it resides in.
+One of the most basic operations in LuaDist is to install a dist. LuaDist was designed to deploy applications into multiple directories so the first expected argument is a path LuaDist will operate on. This `[DEPLOYMENT_DIRECTORY]` can be existing LuaDist deployment or a new desired deployment directory. When this argument is omitted LuaDist will use deployment directory it resides in.
 
 For example to install md5 into LuaDist you can simply use:
 
@@ -47,26 +43,32 @@ For example to install md5 into LuaDist you can simply use:
 If you would like to install md5 and luasocket into a separate directory with all its dependencies with verbose output then use:
 
 ```console
-> luadist /path/to/install install md5 luasocket -verbose=true
+> luadist /path/to/install install md5 luasocket -verbose
 ```
 
-Restricting the version you desire to install can be achieved by providing the optional _version_ argument. 
+Restricting the version you desire to install can be achieved by extending the argument as follows. Additionally you can install multiple dists at the same time.
+
+```console
+> luadist /path/to/my/lua/5.2 install lua-5.2 luasocket
+```
+
+Alternatively you can use logical constraints on the version to be installed.
+
+```console
+> luadist install "luafilesystem<1.5"
+```
 
 Searching for dists.
 --------------------
 
-Similarly to the install command searching for available modules uses almost exactly the same syntax.
+Similarly to the install command searching for available dists uses almost exactly the same syntax.
 
-For example we can search for any dists that contain _jit_ in their name.
+For example we can list all available modules and then search for any dists that contain _jit_ in their name.
 
 ```console
 > luadist search
-> luadist search *socket
-> luadist search lua*
+> luadist search jit
 ```
-
-Searches can be restricted by version constraints but do not allow searching by anything other than dist name at the moment.
-
 
 Listing dist information.
 -------------------------
@@ -77,34 +79,24 @@ Using the info command additional information about deployed and available dists
 > luadist info lua
 ```
 
-Will display information about the dist such as: maintainers, authors, source location, dependencies etc.
-	
-Packing dists.
---------------
-
-To obtain binary dist package a _pack_ command is provided. Invoking the command will pack a dist into an archive inside the current directory. NOTE: this feature requires available zip, it does not install by default.
-
-For example invoking:
-
-```console
-> luadist pack lua
-```
-
-This will create dist named appropriately according to the naming conventions, for osx the result may be _lua-5.1.4-Darwin-i386.dist_
+This will display detailed information about the dist such as: maintainers, authors, source location, dependencies, description etc.
 
 Removing dists.
 ---------------
 
-Removing an installed dist is done using the _remove_ command. Note that doing this may break dependencies.
+Removing an installed dist is done using the _remove_ command. Note that doing this may break dependencies. LuaDist also supports component based installation. This means that files in any dist are marked as one of the following: Runtime, Library, Header, Data, Documentation, Test, Example, Other and Unspecified. You can remove any components as needed eg.
+
+```console
+> luadist remove -components=Documentation,Test
+> luadist remove lua -components=Documentation
+> luadist remove md5
+```
+
+Please note that Library and Header components are required for source based installations of LuaDist and removing them will cause build failures when installing dists that depend on the files. You can however freely remove components from binary deployments or deployments that you do not plan to install other modules into. Removing Runtime component of any package will also remove it from the dependency tree.
 
 Additional arguments.
 ---------------------
 
-The command line utility accepts additional arguments such as _-verbose=true_ or _-debug=false_. These arguments override default values of LuaDist [configuration](Configure) and any configuration value can be changed.
+The command line utility accepts additional arguments such as _-verbose_ or _-debug_. These arguments override default values of LuaDist [configuration](Configure) and any configuration value can be changed.
 
 Additionally any CMake arguments can be provided when building source dists. The syntax is to prefix any variable you wish to modify with _-D_. For example _-DCMAKE\_BUILD\_TYPE=Release_ can be used to force CMake to build release version of the dist.
-
-Lua module API.
-===============
-
-LuaDist provides a simple interface to its functionality with the "dist" module.   Currently there is no API documentation available yet but feel free to read the source if you intend to use LuaDist functionality in your apps.
