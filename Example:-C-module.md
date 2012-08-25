@@ -4,9 +4,7 @@ Building C modules
 Writing CMake scripts for installing C modules without dependenies is very straightforward. The following steps are required:
 
 - Define project name - This is usually equal to the name of the module.
-- Include [dist.cmake](https://github.com/LuaDist/luadist/blob/master/dist.cmake)
-	- This file will set up all variables that contain instalation paths recommended to be used with LuaDist.
-	- Additionally it will define a helper macro for creating Lua C-based modules.
+- Copy the cmake macro folder directory from [our utilities](https://github.com/LuaDist/_util/) 
 - Create the module using a macro
 - Write commands for installing module and other files
 
@@ -18,10 +16,12 @@ For example here is the CMake script for building the [LPeg](https://github.com/
 project ( lpeg C )
 
 # Define minimun version of CMAKE for compatibility
-cmake_minimum_required ( VERSION 2.6 )
+cmake_minimum_required ( VERSION 2.8 )
 
 # Include dist.cmake - defines LuaDist related macros and install paths
-include ( dist.cmake )
+# Also include Lua related macros
+include ( cmake/dist.cmake )
+include ( lua )
 
 # Create and install a Lua module:
 # first parameter is module's name (the name that can be required in Lua)
