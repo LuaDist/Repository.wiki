@@ -31,4 +31,4 @@ Links
 
 [[Basic Use|LuaDist: Use]]
 
-[[Examples|LuaDist: Tutorial]]
+[[Creating Dists|LuaDist: Creating Dists]]
