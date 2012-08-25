@@ -64,6 +64,8 @@ install ( FILES etc/strict.lua DESTINATION ${INSTALL_LMOD} )
 install ( DIRECTORY doc/ DESTINATION ${INSTALL_DOC} )
 ```
 
+NOTE: LuaDist can now make use of the `COMPONENT` information used in the install command. Following components are recognized: Runtime, Library, Header, Documentation, Example, Test, Other and Unspecified
+
 Submitting
 --------
 If you want a module to be added to the LuaDist [Repository Issues](https://github.com/LuaDist/Repository/issues), please create an issue with a link to the github repository to clone. Alternatively you can create pull requests to existing modules referenced in the Repository.
