@@ -5,7 +5,7 @@ The CMake script for installing pure modules is easy.
 All you have to do is:
 
 * define project information editing the `dist.info` file.
-* include the cmake macro folder directory from [our utilities](https://github.com/LuaDist/_util/) 
+* copy the cmake macro folder directory from [our utilities](https://github.com/LuaDist/_util/) 
 * write commands for installing module's files in the `CMakeLists.txt` file.
 
 Here is an commented example fo the [Abelhas](https://github.com/LuaDist/abelhas/blob/master/CMakeLists.txt) module:
