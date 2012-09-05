@@ -42,7 +42,7 @@ After the successful installation, you need to add the path to MinGW to your sys
 Installation:
 
 * Download the latest binary installer from http://cmake.org/HTML/Download.html#latest, concretely _Windows (Win32 Installer)_ and execute it.
-* When installer offers an option to add CMake to the system `PATH` variable, choose that option:
+* When installer offers an option to add CMake to the system `PATH` variable, choose an option to add it _for all users_:
 
 <center>![Adding CMake to the PATH](http://i.imgur.com/hxxuS.png)</center>
 
