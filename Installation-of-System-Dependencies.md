@@ -9,6 +9,7 @@ On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are re
 [todo]
 
 # Microsoft Windows
+We are describing an installation on Windows XP here, but it should be very similar for other versions of Windows as well.
 
 ## C and C++ compilers
 As C and C++ compilers, we will use the ones provided by [MinGW](http://mingw.org) project.
