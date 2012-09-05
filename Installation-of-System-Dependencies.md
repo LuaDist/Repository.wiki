@@ -1,6 +1,6 @@
 ### [under construction]
 
-Luadist requires the presence of C compiler, [Git](http://git-scm.com) (any recent version) and [CMake](http://cmake.org) (at least of version 2.8.4) on the system. For installation of some modules, distributed by LuaDist, C++ compiler can also be required. For installation instructions depending on your operation system, see below.
+Luadist requires the presence of C compiler, [Git](http://git-scm.com) (any recent version) and [CMake](http://cmake.org) (at least of version 2.8.4) on the system. For installation of some modules, distributed by Luadist, C++ compiler can also be required. For installation instructions depending on your operation system, see below.
 
 # Linux (and other Unixes)
 On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are required. The packages that need to be installed depend on the concrete Linux distribution. For example, on Debian based distribution, packages _libc-dev_, _gcc_, _g++_, _make_, _cmake_ and _git_ are needed and you can use the command: `sudo apt-get install build-essential cmake git` to install them from the command line. However, you can use any other system tool (aptitude, yum, pacman...), depending on the distribution you use...
