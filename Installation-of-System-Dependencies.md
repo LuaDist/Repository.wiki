@@ -19,23 +19,43 @@ We will use compilers from [MinGW](http://mingw.org) project.
 
 Installation:
 
-1. Download the installer from http://sourceforge.net/projects/mingw/files/latest/download and execute it.
-2. When the installer offers an option to update the repository catalogues, choose that option.
-3. In the _Select Components_ dialog, choose both C and C++ compilers.
+* Download the installer from http://sourceforge.net/projects/mingw/files/latest/download and execute it.
+* When the installer offers an option to update the repository catalogues, choose that option:
 
-After successful installation, you need to add the path to MinGW to your system `PATH` variable, so that it can be accessed from the command line. This you can do in the option _System_ in the _Control Panel_. Go to the tab _Advanced_ and open the item _Environment Variables_. In the part _System variables_ locate the variable `PATH` and add a string `;C:\MinGW\bin` at the end. Do not change the preceding values, just add this one to the end! Then save the changes.
+<center>![Updating the repository catalogues](http://i.imgur.com/zTBdT.png)</center>
+
+* In the _Select Components_ dialog, choose both C and C++ compilers:
+
+<center>![Selecting components to install](http://i.imgur.com/COLMv.png)</center>
+
+After the successful installation, you need to add the path to MinGW to your system `PATH` variable, so that it can be accessed from the command line.
+
+* In the item _System_ of the _Control Panel_. Go to the tab _Advanced_ and open the item _Environment Variables_:
+
+<center>![Selecting components to install](http://i.imgur.com/h7YNI.png)</center>
+
+* In the part _System variables_ locate the variable _Path_ and add a string `;C:\MinGW\bin` at the end. Do not change the preceding values, just add this one to the end and then save the changes:
+
+<center>![Selecting components to install](http://i.imgur.com/apcJ8.png)</center>
 
 ## CMake
 Installation:
 
-1. Download the latest binary installer from http://cmake.org/HTML/Download.html#latest, concretely _Windows (Win32 Installer)_ and execute it.
-2. When installer offers an option to add CMake to the system `PATH` variable, choose that option.
+* Download the latest binary installer from http://cmake.org/HTML/Download.html#latest, concretely _Windows (Win32 Installer)_ and execute it.
+* When installer offers an option to add CMake to the system `PATH` variable, choose that option:
+
+<center>![Adding CMake to the PATH](http://i.imgur.com/hxxuS.png)</center>
 
 ## Git
 As the git installation, we will use the installer _Git for Windows_ from the project [msysGit](http://msysgit.github.com).
 
 Installation: 
 
-1. Download the installer from http://code.google.com/p/msysgit/downloads/list?can=3&q=full+installer+official+git and execute it.
-2. When the installer offers a selection of components to install, don't change everything, but the _Additional icons_ options.
-3. When the installer offers an options to adjusting the `PATH` environment, select the option _Run Git from the Windows Command Prompt_.
+* Download the installer from http://code.google.com/p/msysgit/downloads/list?can=3&q=full+installer+official+git and execute it.
+* When the installer offers a selection of components to install, don't change everything, but the _Additional icons_ options:
+
+<center>![Selecting components to install](http://i.imgur.com/rdqgF.png)</center>
+
+* When the installer offers an options to adjusting the `PATH` environment, select the option _Run Git from the Windows Command Prompt_:
+
+<center>![Adjusting the PATH environment](http://i.imgur.com/w0o95.png)</center>
