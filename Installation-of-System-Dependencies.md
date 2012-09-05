@@ -1,13 +1,9 @@
 ### [under construction]
 
-Luadist requires the presence of [Git](http://git-scm.com) and [CMake](http://cmake.org) on the system. Instructions for installing both of them, depending on your operation system, follow below.
+Luadist requires the presence of C compiler, [Git](http://git-scm.com) (any recent version) and [CMake](http://cmake.org) (at least of version 2.8.4) on the system. For installation of some modules, C++ compiler can also be required. Instructions for installing all of them, depending on your operation system, follow below.
 
-# Linux
-Needed packages: `libc-dev`, `gcc`, `g++`, `make`, `cmake`, `git`
-
-Installation:
-
-To install these packages, you can use any system tool (apt-get, aptitude, yum, pacman...), depending on the distribution you use. For example, on Ubuntu Linux you can use: `sudo apt-get install build-essential cmake git`
+# Linux (and other Unix)
+On most Linux systems, C and C++ compiler, make, cmake and git are required. The packages that need to be installed depend on the concrete Linux distribution. For example, on Debian based distribution, packages _libc-dev_, _gcc_, _g++_, _make_, _cmake_ and _git_ are needed and you can use the command: `sudo apt-get install build-essential cmake git` in the command line to install them. However, you can use any other system tool (aptitude, yum, pacman...), depending on the distribution you use...
 
 # OS X
 [todo]
@@ -15,7 +11,7 @@ To install these packages, you can use any system tool (apt-get, aptitude, yum, 
 # Microsoft Windows
 
 ## C and C++ compilers
-We will use compilers from [MinGW](http://mingw.org) project.
+As C and C++ compilers, we will use the ones provided by [MinGW](http://mingw.org) project.
 
 Installation:
 
@@ -47,7 +43,7 @@ Installation:
 <center>![Adding CMake to the PATH](http://i.imgur.com/hxxuS.png)</center>
 
 ## Git
-As the git installation, we will use the installer _Git for Windows_ from the project [msysGit](http://msysgit.github.com).
+To install Git, we will use the installer _Git for Windows_ from the project [msysGit](http://msysgit.github.com).
 
 Installation: 
 
