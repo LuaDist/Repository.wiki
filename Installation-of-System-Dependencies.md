@@ -16,7 +16,7 @@ However, you can use any other package management tool (e.g. aptitude, zypper, p
 [todo]
 
 # Microsoft Windows
-We are describing an installation on Windows XP here, but it should be very similar for other versions of Windows as well.
+Below we are describing an installation on Windows XP, but it should be very similar for other versions of Windows as well.
 
 ## C and C++ compilers
 As C and C++ compilers, we will use the ones provided by [MinGW](http://mingw.org) project.
