@@ -60,6 +60,6 @@ Installation:
 
 <center>![Selecting components to install](http://i.imgur.com/rdqgF.png)</center>
 
-* When the installer offers an options to adjusting the `PATH` environment, select the option _Run Git from the Windows Command Prompt_:
+* When the installer offers an options to adjusting the `PATH` environment, select the option _Run Git from the Windows Command Prompt_ (it's crucial to _not_ to select the third option, because it causes problems with _cmake_):
 
 <center>![Adjusting the PATH environment](http://i.imgur.com/w0o95.png)</center>
