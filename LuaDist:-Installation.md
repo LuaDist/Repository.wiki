@@ -1,5 +1,9 @@
+Prerequisites
+-------------
+Luadist requires the presence of C compiler, Git and CMake on the system. See our [[instructions for installation of system dependencies | Installation of System Dependencies]] for more info on installing them.
+
 Obtaining LuaDist
----
+-----------------
 
 Stable releases (source and binary) of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
 
@@ -49,7 +53,7 @@ LuaDist deployment directories are self contained and can be moved around withou
 Building on Windows MinGW (Recommended)
 ---------------------------
 
-For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks.
+For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks. See our [[instructions for installation of system dependencies | Installation of System Dependencies]] for more info on installing them.
 
 Building LuaDist can now be started using the _build.bat_ script. Simply extract sources and run:
 
