@@ -34,7 +34,7 @@ Installation:
 
 After the successful installation, you need to add the path to MinGW to your system `PATH` variable, so that it can be accessed from the command line.
 
-* In the item _System_ of the _Control Panel_. Go to the tab _Advanced_ and open the item _Environment Variables_:
+* Open the item _System_ from the _Control Panel_. Then go to the tab _Advanced_ and open the item _Environment Variables_:
 
 <center>![Selecting components to install](http://i.imgur.com/h7YNI.png)</center>
 
