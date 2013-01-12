@@ -6,9 +6,9 @@ For installation instructions depending on your operation system, see below.
 # Linux (and other Unixes)
 On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are required. The packages that need to be installed depend on the concrete Linux distribution:
 
-* On Debian based distributions (Debian, Ubuntu, Mint...), packages _libc-dev_, _gcc_, _g++_, _make_, _cmake_ and _git_ are needed and you can use the command: `sudo apt-get install build-essential cmake git` to install them from the command line.
+* On **Debian based** distributions (Debian, Ubuntu, Mint...), packages _libc-dev_, _gcc_, _g++_, _make_, _cmake_ and _git_ are needed and you can use the command: `sudo apt-get install build-essential cmake git` to install them from the command line.
 
-* On Red Hat based distributions (Red Hat, Fedora, CentOS...) the required packages can be installed with the command: `sudo yum install make gcc gcc-c++ kernel-devel cmake git`
+* On **Red Hat based** distributions (Red Hat, Fedora, CentOS...) the required packages can be installed with the command: `sudo yum install make gcc gcc-c++ kernel-devel cmake git`
 
 However, you can use any other package management tool (e.g. aptitude, zypper, pacman...), depending on the distribution you use.
 
