@@ -13,7 +13,9 @@ On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are re
 However, you can use any other package management tool (e.g. aptitude, zypper, pacman...), depending on the distribution you use.
 
 # OS X
-[todo]
+On OS X it is essential to have XCode and its Command Line Tools installed, additionally you will need to install [CMake](http://cmake.org).
+
+<center>![Installing XCode Command Line Tools](http://i.imgur.com/ZVR7r.png)</center>
 
 # Microsoft Windows
 Below we are describing an installation on Windows XP, but it should be very similar for other versions of Windows as well.
