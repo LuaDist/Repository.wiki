@@ -12,6 +12,8 @@ On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are re
 
 * On **Arch Linux**: `sudo pacman -S base-devel cmake git`
 
+* On **PCLinuxOS**: `sudo apt-get install gcc gcc-c++ make cmake git`**
+
 However, you can use any other package management tool (e.g. aptitude, zypper...), depending on the distribution you use.
 
 # OS X
