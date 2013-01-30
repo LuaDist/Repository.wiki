@@ -12,7 +12,7 @@ On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are re
 
 * On **Arch Linux**: `sudo pacman -S base-devel cmake git`
 
-* On **Mageia**: `sudo urpmi make gcc gcc-c++ make cmake git`
+* On **Mageia**: `sudo urpmi gcc gcc-c++ make cmake git`
 
 * On **PCLinuxOS**: `sudo apt-get install gcc gcc-c++ make cmake git`
 
