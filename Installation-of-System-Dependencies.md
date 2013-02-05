@@ -36,7 +36,7 @@ Installation:
 
 <center>![Updating the repository catalogues](http://i.imgur.com/zTBdT.png)</center>
 
-* In the _Select Components_ dialog, choose both C and C++ compilers and make sure to include openmp as well:
+* In the _Select Components_ dialog, choose both C and C++ compilers and **make sure to include OpenMP** as well:
 
 <center>![Selecting components to install](http://i.imgur.com/COLMv.png)</center>
 
