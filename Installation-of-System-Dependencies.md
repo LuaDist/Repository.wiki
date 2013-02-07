@@ -12,6 +12,8 @@ On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are re
 
 * On **Arch Linux**: `sudo pacman -S base-devel cmake git`
 
+* On **openSUSE**: `sudo zypper install --no-recommends gcc gcc-c++ make git` and then install `cmake` manually from http://cmake.org/cmake/resources/software.html#latest (cmake distributed in openSUSE is somehow weird ;)
+
 * On **Mageia**: `sudo urpmi gcc gcc-c++ make cmake git`
 
 * On **PCLinuxOS**: `sudo apt-get install gcc gcc-c++ make cmake git`
