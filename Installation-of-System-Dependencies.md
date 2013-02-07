@@ -18,7 +18,7 @@ On most Linux systems, _C_ and _C++_ compilers, _make_, _cmake_ and _git_ are re
 
 * On **PCLinuxOS**: `sudo apt-get install gcc gcc-c++ make cmake git`
 
-However, you can use any other package management tool (e.g. aptitude, zypper...), depending on the distribution you use.
+However, you can use any other package management tool (e.g. aptitude), depending on the distribution you use.
 
 # OS X
 On OS X it is essential to have XCode and its Command Line Tools installed, additionally you will need to install [CMake](http://cmake.org).
