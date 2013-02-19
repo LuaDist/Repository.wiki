@@ -4,7 +4,7 @@ Building C modules with Dependencies
 CMake scripts can search for required files and libraries when building to satisfy the modules dependencies. Dependencies can be provided by LuaDist itself or by other means, for example by using the host operating system package manager. The following steps are usually needed to build modules with dependencies:
 
 - Define project name - usually the name of the module.
-- Copy the cmake macro folder directory from [our utilities](https://github.com/LuaDist/_util/) 
+- Copy the cmake macro folder directory from [our Tools](https://github.com/LuaDist/Tools/) 
 - Instruct CMake to search for dependencies.
 - Check if all external dependenies were found.
 - Create a module using the provided macro.
