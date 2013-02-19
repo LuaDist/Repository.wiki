@@ -4,7 +4,7 @@ Building C modules
 Writing CMake scripts for installing C modules without dependenies is very straightforward. The following steps are required:
 
 - Define project name - This is usually equal to the name of the module.
-- Copy the cmake macro folder directory from [our utilities](https://github.com/LuaDist/_util/) 
+- Copy the cmake macro folder directory from [our Tools](https://github.com/LuaDist/Tools/) 
 - Create the module using a macro
 - Write commands for installing module and other files
 
