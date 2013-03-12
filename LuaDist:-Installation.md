@@ -11,7 +11,7 @@ For the lazy. Takes a while .. you can get a coffee. Oh, and you need XCode/Buil
 echo "$(curl -fksSL https://raw.github.com/gist/2394281/luadist.sh)" | bash
 ```
 
-Clone the Bootstrap repository (optional)
+Clone the Bootstrap repository to obtain the sources
 ----------------
 
 If you are feeling adventurous you can also try using the development repository of the install process instead of using downloaded sources.
@@ -49,10 +49,10 @@ Building on Windows MinGW (Recommended)
 
 For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks. See [[Installation of System Dependencies]] for instructions and help with this.
 
-Building LuaDist can now be started using the _build.bat_ script. Simply extract sources and run:
+Building LuaDist can now be started using the _build.bat_ script that can be found in the root of the checked out git repository (see above). To build simply run:
 
 ```bash
-cd unpacked\luadist
+cd luadist
 bootstrap.bat
 ```
 
@@ -65,7 +65,7 @@ cd C:\my_lua\bin
 lua -e "require 'md5'"
 ```
 
-LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory. 
+LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory and rename it to whatever you want.
 
 What Now ?
 ---------
