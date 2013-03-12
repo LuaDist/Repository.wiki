@@ -31,4 +31,4 @@ Links
 
 [[Basic Use|LuaDist: Use]]
 
-[[Creating Dists|LuaDist: Creating Packages]]
+[[Creating Packages|LuaDist: Creating Packages]]
