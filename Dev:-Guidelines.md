@@ -21,7 +21,7 @@ All LuaDist repositories should follow these simple rules.
    * If tag already exists for add an incremental "-1" "-2" .. "-n" suffix to the version tag, re-tagging is ok.
    * Delete tags not pointing to LuaDist release. Use version number as in dist.info without "v" prefix.
       * Do not tag development versions. LuaDist provides "scm" modules that always point to "master".
-      * NOTE: 
+      * NOTE: Always pull from other repositories with --no-tags to avoid pulling in unwanted tags
 * Master branch should always point to most recent package source version.
 * Binaries are committed into orphan branches that follow Arch-type name convention.
 * All new modifications should be developed in branches other than master.
@@ -31,13 +31,14 @@ All LuaDist repositories should follow these simple rules.
 LuaDist/Repository
 ---
 
-Primary repository that aggregates all module sub-repositories in the distribution. The purpose of this repository is to ease development and generate _dist.manifest_ file for the deployment utility. While working with this repository keep the following in mind:
+Primary repository that aggregates all module sub-repositories in the distribution. The purpose of this repository is to ease development and act as a package manifest for the deployment utility. While working with this repository keep the following in mind:
 
 * ! All Development issues go here.
    * Issues in other repositories are discouraged.
 * Submodules DO NOT point to master.
    * When working with a repository always check your branch, you may loose your changes.
    * Make sure the repository is up to date.
+   * All submodules have to be added using the git:// protocol
 * If you update master branch of any module make sure LuaDist/Repository points to it.
 
 Workflow
@@ -65,28 +66,7 @@ $ cd _install
 $ bin/luadist
 ```
 
-Step 3. Configure LuaDist to use local Repository as primary dist source
-
-```console
-$ # Edit LuaDist config
-$ nano LuaDist/lib/lua/dist/config.lua
-```
-
-Add path to the local repository as follows:
-
-```lua
--- URLs of repositories to search for dists. http:// or file:// URLs are cecognized atm.
-repo = {
-	--- Use local repo to speed things (NOTE: no tailing slash)
-	"file:///home/myself/luadist/Repository",
-	--- Official repo
-	"https://github.com/LuaDist/Repository/raw/master/"
-}
-```
-
-Now your local repository has precedence when installing modules. Modules not available in it will be fetched online.
-
-Step 4. New modules
+Step 3. New modules
 
 To add a new module first create the repository on github and then add a submodule to Repository as follows:
 
@@ -96,23 +76,18 @@ $ git submodule add git://github.com/LuaDist/module.git
 $ cd module
 ```
 
-Step 5. Compilation and Development
+Step 4. Compilation and Development
 
 Once you are done with your work you can install the module using LuaDist into a test folder:
 
 ```console
-$ LuaDist/bin/luadist _test install module -verbose=true
+$ cd my_project
+$ LuaDist/bin/luadist _test make -verbose -debug
 ```
 
-This will also look for any dependencies the module has. To reinstall it you can call _make_ instead of install, the difference is that it overwrites the install, does not take dependencies into account and expects a path as the module identificator.
+This will also look for any dependencies the package has.
 
-```console
-$ cd module
-$ ../LuaDist/bin/luadist make . -verbose=true
-$ # Repeat until development is done
-```
-
-Step 6. Publishing the module
+Step 5. Publishing the module
 
 When you are done developing you need to push the work into the module repository and update Repository and its manifest.
 
@@ -131,23 +106,20 @@ $ git push
 $ git push --tags
 ```
 
-Step 7. Updating Repository
+Step 6. Updating Repository
 
-Once this is done we need to push Repository changes:
+Once this is done we need to push Repository changes so that the module can be found by the luadist utility. This only needs to be done once when the new module is added. For module updates you do not need to update the Repository.
 
 ```console
-$ # Update manifest (get a coffee)
-$ LuaDist/bin/lua manifest.lua
 $ # Commit and publish
-$ git commit dist.manifest -m "Added/Updated module"
+$ git commit .gitmodules module_name -m "Added module XXX"
 $ git push
 ```
 
-You can delete the local submodule and check install from online
+Check install from online source
 
 ```console
-$ rm -rf module
-$ LuaDist/bin/luadist _test install module
+$ LuaDist/bin/luadist _test install module -verbose
 ```
 
 Hopefully all goes ok. Have fun developing.
