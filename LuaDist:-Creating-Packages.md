@@ -1,10 +1,10 @@
-Creating Dists
+Creating Packages
 ---
-Creating source dists is relatively straightforward process, for most Lua modules this does not require any knowledge of CMake. However every source dist needs to provide a _CMakeLists.txt_ file and [dist.info](Dist) so LuaDist can automatically deploy it. Since writing CMake is rather painful we provide and useful set of macros to aid most projects.
+Creating source packages is relatively straightforward process, for most Lua modules this does not require any knowledge of CMake. However every source dist needs to provide a _CMakeLists.txt_ file and [dist.info](Dist) so LuaDist can automatically deploy it. Since writing CMake is rather painful especially for beginners we provide and useful set of macros to aid most projects.
 
 _CMakeLists.txt_ files describe how to build source packages. These are not required inside binary packages but are the only supported way of building source packages in LuaDist. For basic informarion about CMake visit its online [documentation](http://www.cmake.org/cmake/help/cmake-2-8-docs.html).
 
-For convenience we provide few useful macros in a CMake include file called [dist.cmake](https://github.com/LuaDist/_util/blob/master/cmake/dist.cmake). Additionally for Lua based project we provide additional macros such as _install_lua_module_ using the [lua.cmake](https://github.com/LuaDist/_util/blob/master/cmake/lua.cmake), both will be used in the examples.
+For convenience we provide few useful macros in a CMake include file called [dist.cmake](https://github.com/LuaDist/Tools/blob/master/cmake/dist.cmake). Additionally for Lua based project we provide additional macros such as _install_lua_module_ using the [lua.cmake](https://github.com/LuaDist/Tools/blob/master/cmake/lua.cmake), both will be used in the examples.
 
 ###Some LuaDist conventions to keep in mind
 * No versioning of libraries or any other files if it can be helped.
@@ -48,7 +48,7 @@ set ( INSTALL_TEST ${INSTALL_DATA}/test CACHE "Directory to store tests in." )
 set ( INSTALL_DOC ${INSTALL_DATA}/doc CACHE "Directory to store documentation in." )
 ```
 
-For Lua module dists use following paths.
+For Lua module use following paths.
 ```cmake
 set ( INSTALL_LMOD ${INSTALL_LIB}/lua CACHE "Directory to store lua modules in." )
 set ( INSTALL_CMOD ${INSTALL_LIB}/lua CACHE "Directory to store lua binary modules in." )
