@@ -2,12 +2,6 @@ Prerequisites
 -------------
 Luadist requires the presence of C compiler, Git and CMake on the system. See [[Installation of System Dependencies]] for instructions and help with this.
 
-Obtaining LuaDist
------------------
-
-Stable releases (source and binary) of LuaDist can be downloaded from the [Downloads](https://github.com/LuaDist/Repository/downloads) section of the [Repository](https://github.com/LuaDist/Repository).
-
-
 Unix/Linux/OSX One Liner including batteries package
 ------------
 
