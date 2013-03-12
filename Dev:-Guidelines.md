@@ -66,6 +66,7 @@ $ cd _install
 $ bin/luadist
 ```
 
+NOTE: Make sure LUA_CPATH and LUA_PATH environment variables are not set. `unset LUA_CPATH && unset LUA_PATH`.
 Step 3. New modules
 
 To add a new module first create the repository on github and then add a submodule to Repository as follows:
