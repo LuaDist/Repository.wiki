@@ -61,12 +61,14 @@ $ # You can check out any submodule you want to work on in the same manner
 $ git submodule update --init bootstrap
 $ cd bootstrap && git submodule update --init
 $ cd ..
+$ # Make sure LUA_CPATH and LUA_PATH is not used
+$ unset LUA_CPATH && unset LUA_PATH
+$ # Build
 $ ./install bootstrap
 $ cd _install
 $ bin/luadist
 ```
 
-NOTE: Make sure LUA_CPATH and LUA_PATH environment variables are not set. `unset LUA_CPATH && unset LUA_PATH`.
 Step 3. New modules
 
 To add a new module first create the repository on github and then add a submodule to Repository as follows:
