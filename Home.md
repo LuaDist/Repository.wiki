@@ -25,10 +25,10 @@ Links
 
 [[Repository State|Module Build Status]]
 
-[Downloads](https://github.com/LuaDist/Repository/downloads)
+[Downloads](https://www.luadist.org)
 
 [[Installation|LuaDist: Installation]]
 
 [[Basic Use|LuaDist: Use]]
 
-[[Creating Dists|LuaDist: Creating Dists]]
+[[Creating Dists|LuaDist: Creating Packages]]
