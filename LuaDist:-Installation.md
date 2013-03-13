@@ -11,10 +11,12 @@ For the lazy. Takes a while .. you can get a coffee. Oh, and you need XCode/Buil
 echo "$(curl -fksSL https://raw.github.com/gist/2394281/luadist.sh)" | bash
 ```
 
+If you rather do this by hand then read on.
+
 Clone the Bootstrap repository to obtain the sources
 ----------------
 
-If you are feeling adventurous you can also try using the development repository of the install process instead of using downloaded sources.
+To get LuaDist running we need to bootstrap a simple LuaDist environment that can build itself. For that we need to get LuaDist sources from git.
 
 ```bash
 git clone git://github.com/LuaDist/bootstrap.git
