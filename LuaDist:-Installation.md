@@ -19,9 +19,8 @@ Clone the Bootstrap repository to obtain the sources
 To get LuaDist running we need to bootstrap a simple LuaDist environment that can build itself. For that we need to get LuaDist sources from git.
 
 ```bash
-git clone git://github.com/LuaDist/bootstrap.git
-cd bootstrap
-git submodule update --init
+git clone  --recursive git://github.com/LuaDist/bootstrap.git _bootstrap
+cd _bootstrap
 ```
 
 Building on Unix, OSX, Linux, Cygwin ...
