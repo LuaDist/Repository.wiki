@@ -1,6 +1,6 @@
 Creating Packages
 ---
-Creating source packages is relatively straightforward process, for most Lua modules this does not require any knowledge of CMake. However every source dist needs to provide a _CMakeLists.txt_ file and [dist.info](Dist) so LuaDist can automatically deploy it. Since writing CMake is rather painful especially for beginners we provide and useful set of macros to aid most projects.
+Creating source packages is relatively straightforward process, for most Lua modules this does not require any knowledge of CMake. However every source dist needs to provide a _CMakeLists.txt_ file and [dist.info](LuaDist: Creating Packages) so LuaDist can automatically deploy it. Since writing CMake is rather painful especially for beginners we provide and useful set of macros to aid most projects.
 
 _CMakeLists.txt_ files describe how to build source packages. These are not required inside binary packages but are the only supported way of building source packages in LuaDist. For basic informarion about CMake visit its online [documentation](http://www.cmake.org/cmake/help/cmake-2-8-docs.html).
 
@@ -69,4 +69,3 @@ NOTE: LuaDist can now make use of the `COMPONENT` information used in the instal
 Submitting
 --------
 If you want a module to be added to the LuaDist [Repository Issues](https://github.com/LuaDist/Repository/issues), please create an issue with a link to the github repository to clone. Alternatively you can create pull requests to existing modules referenced in the Repository.
-
