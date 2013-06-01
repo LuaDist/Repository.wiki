@@ -1,5 +1,3 @@
-### [under construction]
-
 Luadist requires the presence of C compiler, [Git](http://git-scm.com) (any recent version) and [CMake](http://cmake.org) (at least of version 2.8.4) on the system. For installation of some modules distributed by Luadist, C++ compiler can also be required.
 For installation instructions depending on your operation system, see below.
 
