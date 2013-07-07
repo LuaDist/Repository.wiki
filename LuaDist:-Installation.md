@@ -48,7 +48,7 @@ LuaDist deployment directories are self contained and can be moved around withou
 Building on Windows MinGW (Recommended)
 ---------------------------
 
-For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks. See [[Installation of System Dependencies]] for instructions and help with this.
+For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks. See [Installation of System Dependencies](https://github.com/LuaDist/Repository/wiki/Installation-of-System-Dependencies#microsoft-windows) for instructions and help with this.
 
 Building LuaDist can now be started using the _build.bat_ script that can be found in the root of the checked out git repository (see above). To build simply run:
 
