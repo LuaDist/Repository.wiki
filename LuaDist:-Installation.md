@@ -8,7 +8,7 @@ Unix/Linux/OSX One Liner including batteries package
 For the lazy. Takes a while .. you can get a coffee. Oh, and you need XCode/Build Tools and [CMake](http://www.cmake.org).
 
 ```bash
-echo "$(curl -fksSL https://raw.github.com/gist/2394281/luadist.sh)" | bash
+echo "$(curl -fksSL https://tinyurl.com/luadist)" | bash
 ```
 
 If you rather do this by hand then read on.
