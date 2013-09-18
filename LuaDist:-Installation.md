@@ -2,7 +2,7 @@ Prerequisites
 -------------
 Luadist requires the presence of C compiler, Git and CMake on the system. See [[Installation of System Dependencies]] for instructions and help with this.
 
-Unix/Linux/OSX One Liner including batteries package
+Unix/Linux/OSX One Liner
 ------------
 
 For the lazy. Takes a while .. you can get a coffee. Oh, and you need XCode/Build Tools and [CMake](http://www.cmake.org).
