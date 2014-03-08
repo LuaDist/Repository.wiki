@@ -54,7 +54,7 @@ Building LuaDist can now be started using the _build.bat_ script that can be fou
 
 ```bash
 cd luadist
-bootstrap.bat
+install.bat bootstrap
 ```
 
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment.
