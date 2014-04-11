@@ -48,13 +48,14 @@ LuaDist deployment directories are self contained and can be moved around withou
 Building on Windows MinGW (Recommended)
 ---------------------------
 
-For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) needs to be installed. Make sure you include it in our environment when the installer asks. See [Installation of System Dependencies](https://github.com/LuaDist/Repository/wiki/Installation-of-System-Dependencies#microsoft-windows) for instructions and help with this.
+For building LuaDist on systems running Windows we recommend using the [MinGW](http://www.mingw.org) compiler. However most users will find it easier to install MinGW using a installer available from [TDM](http://www.tdragon.net/recentgcc/). Next, [CMake](http://www.cmake.org) and [Git](http://msysgit.github.io/) need to be installed. Make sure you include both in your environment when the installer asks. See [Installation of System Dependencies](https://github.com/LuaDist/Repository/wiki/Installation-of-System-Dependencies#microsoft-windows) for instructions and help with this.
 
-Building LuaDist can now be started using the _build.bat_ script that can be found in the root of the checked out git repository (see above). To build simply run:
+Building LuaDist can be started using the batch script that can be found in the root of the checked out git repository. To clone and build simply run:
 
 ```bash
-cd luadist
-install.bat bootstrap
+git clone  --recursive git://github.com/LuaDist/bootstrap.git _bootstrap
+cd _bootstrap
+bootstrap.bat
 ```
 
 Once LuaDist is built it will be installed into _\_install_ subdirectory. To test the result we try to build a new deployment.
@@ -66,7 +67,7 @@ cd C:\my_lua\bin
 lua -e "require 'md5'"
 ```
 
-LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the directory into your home directory and rename it to whatever you want.
+LuaDist deployment directories are self contained and can be moved around without the need to install components into the host operating system. To install LuaDist simply copy the _\_install_ directory into your home directory and rename it to whatever you want (the _\_bootstrap_ directory can then safely be deleted).
 
 What Now ?
 ---------
