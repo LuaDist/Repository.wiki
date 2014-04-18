@@ -59,11 +59,11 @@ Installation:
 <center>![Adding CMake to the PATH](http://i.imgur.com/hxxuS.png)</center>
 
 ## Git
-To install Git, we will use the installer _Git for Windows_ from the project [msysGit](http://msysgit.github.com).
+To install Git, we will use the installer _Git for Windows_ from the project [msysGit](http://msysgit.github.io).
 
 Installation: 
 
-* Download the installer from http://code.google.com/p/msysgit/downloads/list?can=3&q=full+installer+official+git and execute it.
+* Download the installer from http://msysgit.github.io and execute it.
 * When the installer offers a selection of components to install, don't change everything, but the _Additional icons_ options:
 
 <center>![Selecting components to install](http://i.imgur.com/rdqgF.png)</center>
