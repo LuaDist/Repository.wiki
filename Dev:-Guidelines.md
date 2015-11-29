@@ -4,7 +4,7 @@ Repositories
 Source code repositories of existing projects are imported into LuaDist as follows:
 
 * Projects already in git(hub) are forked.
-  [https://github.com/LuaDist/vstruct/network]()
+  [](https://github.com/LuaDist/vstruct/network)
 * For [lhf projects](http://www.tecgraf.puc-rio.br/~lhf/ftp/lua/), we just import the latest 4.0, 5.0, and 5.1 tarballs.
   [https://github.com/LuaDist/lpack/network]()
 * For [luaforge projects](https://github.com/luaforge/), recently [partially converged](http://lua-users.org/lists/lua-l/2011-01/msg01234.html) to git,
